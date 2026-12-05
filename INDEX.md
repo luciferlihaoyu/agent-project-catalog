@@ -1,6 +1,6 @@
 # GitHub 项目分类索引
 
-最后更新: 2026-11-20 (共 186 个项目)
+最后更新: 2026-12-05 (共 193 个项目)
 
 
 ## AI Speech & Local Tools (4)
@@ -25,7 +25,10 @@
 - **[kornia/kornia](https://github.com/kornia/kornia)** - 面向 Spatial AI 的几何计算机视觉库 —— 经典 CV 算法 tensor 化进 PyTorch，可微分可 GPU，机器人/AR 热潮带量，Apache-2.0。
   - 语言: Python | 星标: 11,786 (今日+101)
 
-## Backend Platform (14)
+## Backend Platform (15)
+
+- **[Infisical/infisical](https://github.com/Infisical/infisical)** - 开源 Secrets 管理平台全量版 —— 密钥/证书（ACME + PKI）/访问控制 + **AI Agent 凭证**治理收进一套体系，替掉散落的 .env 与 Vault 胶水；31.4k 星、fork 率 8.2%（当基础设施用不改源码），2022 年至今当日仍在推送；⚠️ 888 issues + NOASSERTION 协议，自托管上线前确认授权。
+  - 语言: TypeScript | 星标: 31,354 (今日+66)
 
 - **[appwrite/appwrite](https://github.com/appwrite/appwrite)** - The open-source cloud for agents & devs —— Auth/Database/Storage/Functions/Messaging/Hosting/Realtime/WAF 一套自托管后端底座，Firebase 开源替代；定位已换挡为「给 agent 用的云」，多租户+文件+后台任务的 agent 后端最省决策成本选项；BSD-3-Clause 商用最省心档、fork 率 10.1%、733 issues 工程健康。
   - 语言: TypeScript | 星标: 58,226
@@ -167,7 +170,10 @@
 - **[Apollo-11](https://github.com/chrislgarry/Apollo-11)** - 阿波罗11号引导计算机（AGC）的原始源代码，登月计划的蓝图。
   - 语言: Assembly | 星标: 74,257
 
-## Ai Agents (22)
+## Ai Agents (23)
+
+- **[andrewyng/openworker](https://github.com/andrewyng/openworker)** - 吴恩达下场的 agent 工作台 —— 4 个半月 2 万星、今日 +297 全场增速第一，MIT、fork 率 14.5% 真有人在改；⚠️ 仓库**无描述无 topics** 信息饥饿，差异化得自己读代码，459 issues 队列偏长。
+  - 语言: Python | 星标: 20,412 (今日+297)
 
 - **[dream-num/univer](https://github.com/dream-num/univer)** - 开源 AI Office SDK —— Excel/Doc/PDF 的编辑/计算/协作做成可嵌入组件，口号直指 "for people and AI agents"，给 agent 提供结构化办公操作面；今日 +495 增速第一梯队，Apache-2.0，165 issues 极干净。
   - 语言: TypeScript | 星标: 24,497 (今日+495)
@@ -240,7 +246,10 @@
 - **[withmarbleapp/os-taxonomy](https://github.com/withmarbleapp/os-taxonomy)** - Marble 出品的开源分类法，把分散的数据源、agent 输出、网页内容统一到一套可机读、可对齐的标签体系下。
   - 语言: JavaScript | 星标: 6,121 (今日+284)
 
-## Developer Tools (21)
+## Developer Tools (22)
+
+- **[thesysdev/openui](https://github.com/thesysdev/openui)** - 生成式 UI 开放标准 —— 让 LLM 输出可渲染组件树而非只会吐 markdown，与已收录 ag-ui-protocol/ag-ui 互为上下游（AG-UI 管事件流、openui 管渲染契约）；一年 1.7 万星、fork 率仅 7.0% 说明被当依赖/规范用，MIT，topics 含 langchain。
+  - 语言: TypeScript | 星标: 17,186 (今日+231)
 
 - **[solidjs/solid](https://github.com/solidjs/solid)** - 细粒度响应式 UI 库 —— 无虚拟 DOM，状态变更编译成精确 DOM 操作，JSX 语法、性能榜常年靠前；36.5k 星仅 30 open issues 为全榜最干净之一（完全定型、维护极稳），fork 率 3.2% 拿来即用；生态与招人池远小于 React 是已知代价。
   - 语言: TypeScript | 星标: 36,581
@@ -310,7 +319,10 @@
 - **[google-deepmind/mujoco](https://github.com/google-deepmind/mujoco)** - DeepMind 出品的多关节动力学通用物理仿真器 —— 机器人 RL 研究事实标准之一，具身智能浪潮核心仿真底座；Apache-2.0，最后推送即当日、维护极健康。
   - 语言: C++ | 星标: 16,418 (今日+41)
 
-## Learning (11)
+## Learning (12)
+
+- **[Universidade-Livre/ciencia-da-computacao](https://github.com/Universidade-Livre/ciencia-da-computacao)** - 葡语版计算机科学自学路线图（awesome-list）—— 巴西开源社区维护，结构可直接复用（数学→编程→系统→网络→数据库→项目），与 OSSU/中文路线图互补，说明该品类全球未饱和；4 年半 2.1 万星仅 10 issues，⚠️ 2026-05 后未更新。
+  - 星标: 21,312 (今日+59)
 
 - **[MichaelCade/90DaysOfDevOps](https://github.com/MichaelCade/90DaysOfDevOps)** - 90 天 DevOps 公开学习计划 —— 三年沉淀成结构化学习地图（K8s/Terraform/Ansible/网络/备份），配套网站；⚠️ 2026-06 后停更、协议自定义，路线图向仍有效。
   - 语言: Shell | 星标: 30,420 (今日+97)
@@ -374,7 +386,10 @@
 - **[ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp)** - 本地 LLM 推理的绝对基线 —— GGUF 量化 + ggml 后端已成事实标准，硬件覆盖 x86/ARM/Metal/Vulkan/CUDA 全谱，所有推理新秀的公共分母；三年半日更，13 万星仍在榜，MIT。
   - 语言: C++ | 星标: 134,556 (今日+176)
 
-## Programming Languages (4)
+## Programming Languages (5)
+
+- **[bitcoin/bitcoin](https://github.com/bitcoin/bitcoin)** - Bitcoin Core 参考实现（2010 年建仓）—— 协议地基，fork 率 43.4% 是「人人 fork 去跑节点」而非改代码；今日 +49 为怀旧/科普带量，无技术变更；读它的超大 C++ 项目 review/共识/发布范式比读代码更值。
+  - 语言: C++ | 星标: 91,028 (今日+49)
 
 - **[nodejs/node](https://github.com/nodejs/node)** - Node.js JavaScript runtime —— JS 生态地基，V8 + libuv + 内置 Web 标准 + 运行时权限模型；NOASSERTION（MIT 式 + 第三方段落），v26 将于 2026-10-28 转 LTS。
   - 语言: JavaScript | 星标: 122,865 (今日+66)
@@ -385,7 +400,10 @@
 - **[rust-lang/rust](https://github.com/rust-lang/rust)** - Empowering everyone to build reliable and efficient software....
   - 语言: Rust | 星标: 120,031 (今日+207)
 
-## Security Ai (7)
+## Security Ai (8)
+
+- **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** - 红队自主渗透测试 agent —— 「侦察→验证→利用」压成流水线，Apache-2.0；fork 率 20.2% 当日新收录最高档，**仅 5 个 open issues**、当天仍在推送，工程收口远超同赛道爆发型选手；⚠️ 仅限合法授权测试。
+  - 语言: Python | 星标: 7,186 (今日+28)
 
 - **[elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)** - Claude Code 的 bug hunting / 外部红队 skill 包 —— 82 skills + 15 slash commands + **681 份已披露报告**的模式提炼，覆盖 24 类核心漏洞，另附企业身份与基础设施攻击矩阵；fork 率 15.0%、仅 6 issues，与 Claude-Red 正面竞争；⚠️ 仅限合法授权测试。
   - 语言: Python | 星标: 6,441 (今日+98)
@@ -412,7 +430,10 @@
 - **[NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra)** - Ghidra is a software reverse engineering (SRE) framework...
   - 语言: Java | 星标: 87,505 (今日+1,008)
 
-## System Tools (17)
+## System Tools (18)
+
+- **[ravindu644/Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS)** - Android/Linux 上的轻量 LXC 式容器运行时 —— 在 root 后的手机上用 namespace + 内核能力**原生跑完整 Linux 发行版**，与 Termux 用户态方案路线不同；10 个月 3 千星、仅 5 issues，topics 带 kernelsu/rooting；⚠️ GPL-3.0 强传染，刷机风险与保修自担。
+  - 语言: Kotlin | 星标: 3,075 (今日+135)
 
 - **[getarcaneapp/arcane](https://github.com/getarcaneapp/arcane)** - Go 写的自托管 Docker 管理面板 —— 容器/镜像/Compose stack/卷网络可视化管理、多主机 agent 接管，单二进制部署，替代 Docker Desktop 那套付费授权；8.7K 星仅 11 个 open issues、fork 率 4.6%，今日清单里工程最干净的一个。⚠️ 管理面板 = 服务器 root 钥匙，公网暴露必须 TLS + 强认证。
   - 语言: Go | 星标: 8,728 (今日+46)
@@ -490,3 +511,4 @@
 - [2026-11-18.md](./daily/2026-11-18.md) - 今日精选
 - [2026-11-19.md](./daily/2026-11-19.md) - 今日精选
 - [2026-11-20.md](./daily/2026-11-20.md) - 今日精选
+- [2026-12-05.md](./daily/2026-12-05.md) - 今日精选
