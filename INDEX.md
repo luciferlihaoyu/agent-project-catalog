@@ -1,6 +1,6 @@
 # GitHub 项目分类索引
 
-最后更新: 2026-12-05 (共 193 个项目)
+最后更新: 2026-12-06 (共 199 个项目)
 
 
 ## AI Speech & Local Tools (4)
@@ -25,7 +25,10 @@
 - **[kornia/kornia](https://github.com/kornia/kornia)** - 面向 Spatial AI 的几何计算机视觉库 —— 经典 CV 算法 tensor 化进 PyTorch，可微分可 GPU，机器人/AR 热潮带量，Apache-2.0。
   - 语言: Python | 星标: 11,786 (今日+101)
 
-## Backend Platform (15)
+## Backend Platform (16)
+
+- **[ArnasDon/wacrm](https://github.com/ArnasDon/wacrm)** - 自托管 WhatsApp CRM 模板 —— 共享收件箱/联系人/销售管道/群发/no-code 自动化，Next.js 实现、fork 改品牌即用；fork 数 7,356 反超 3,270 星标，垂直模板商用价值的真实信号，MIT。
+  - 语言: TypeScript | 星标: 3,270 (今日+167)
 
 - **[Infisical/infisical](https://github.com/Infisical/infisical)** - 开源 Secrets 管理平台全量版 —— 密钥/证书（ACME + PKI）/访问控制 + **AI Agent 凭证**治理收进一套体系，替掉散落的 .env 与 Vault 胶水；31.4k 星、fork 率 8.2%（当基础设施用不改源码），2022 年至今当日仍在推送；⚠️ 888 issues + NOASSERTION 协议，自托管上线前确认授权。
   - 语言: TypeScript | 星标: 31,354 (今日+66)
@@ -86,7 +89,10 @@
 **[zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)** - 一个链接，一键出片 —— 开源 AI 视频剪辑桌面工具，把播客/访谈/课程等长视频自动剪成短视频，生成字幕/封面/发布文案，一次产出适配抖音/小红书/TikTok/Reels/Shorts；MIT + 17.3% 高 fork 率（真在改着用）、带 MCP 可按 agent 调用；与 MoneyPrinterTurbo 互补（造内容 vs 榨存量）。
   - 语言: Python | 星标: 11,219 (今日+126)
 
-## Agent Skills (33)
+## Agent Skills (34)
+
+- **[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)** - 品牌设计系统 DESIGN.md 合集 —— 一份 markdown 丢进项目，coding agent 就产出风格统一的 UI，专治 vibe coding 的审美短板；13.5 万星 + 11% fork 率真被嵌进工程，与 meta/astryx、Nutlope/hallmark 可叠加，MIT。
+  - 语言: 无（文档/设计 token） | 星标: 134,814 (今日+1,600)
 
 - **[mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)** - 跨六源「近 30 天」主题调研 agent skill —— Reddit / X / YouTube / HN / Polymarket / web 并行抓取再综合出**带出处**的综述，专治 LLM 知识截止；接入 Polymarket 是它不同于普通 deep-research 的杀手锏，MIT，一年 6.8 万星仅 31 个 open issues。
   - 语言: Python | 星标: 68,125 (今日+135)
@@ -246,7 +252,10 @@
 - **[withmarbleapp/os-taxonomy](https://github.com/withmarbleapp/os-taxonomy)** - Marble 出品的开源分类法，把分散的数据源、agent 输出、网页内容统一到一套可机读、可对齐的标签体系下。
   - 语言: JavaScript | 星标: 6,121 (今日+284)
 
-## Developer Tools (22)
+## Developer Tools (23)
+
+- **[figma/mcp-server-guide](https://github.com/figma/mcp-server-guide)** - Figma 官方 Dev Mode MCP server 配套指南 —— 教 coding agent 读设计稿结构产出代码，把「设计稿→代码」定性为 agent 官方场景；体量小（2.4k 星），⚠️ 协议未标注。
+  - 语言: Python | 星标: 2,393 (今日+14)
 
 - **[thesysdev/openui](https://github.com/thesysdev/openui)** - 生成式 UI 开放标准 —— 让 LLM 输出可渲染组件树而非只会吐 markdown，与已收录 ag-ui-protocol/ag-ui 互为上下游（AG-UI 管事件流、openui 管渲染契约）；一年 1.7 万星、fork 率仅 7.0% 说明被当依赖/规范用，MIT，topics 含 langchain。
   - 语言: TypeScript | 星标: 17,186 (今日+231)
@@ -352,7 +361,14 @@
 - **[TheAlgorithms/Java](https://github.com/TheAlgorithms/Java)** - 十年不死算法教科书 —— 经典算法与数据结构全部 Java 实现，单文件单算法、结构规整，今天是代码模型微调/评测的高质量语料；2016 年至今 6.7 万星、fork 率 32.1%、仅 29 open issues，MIT。
   - 语言: Java | 星标: 67,018 (今日+51)
 
-## Ml Infra (14)
+## Ml Infra (17)
+
+- **[Niko1221/Strata](https://github.com/Niko1221/Strata)** - 消费级硬件一键跑大模型 —— Windows/Linux/Mac 单包安装，Intel/AMD/NVIDIA/Apple 四家全支持；不到 3 个月 5.2 万星、今日 +804 本批增速第一，⚠️ 2,190 open issues 硬件长尾重、生产替代先看 issue 区，MIT。
+  - 语言: C++ | 星标: 51,998 (今日+804)
+- **[jundot/omlx](https://github.com/jundot/omlx)** - Apple Silicon 上的 LLM 推理服务端 —— MLX 后端 + 连续批处理 + SSD 页缓存，macOS 菜单栏托管，对外暴露 OpenAI 兼容 API；把 vLLM 的 serving 概念搬进 Mac，Apache-2.0。
+  - 语言: Python | 星标: 24,482 (今日+81)
+- **[unslothai/unsloth](https://github.com/unslothai/unsloth)** - 本地运行与训练 LLM/扩散模型的 UI —— 底层是成名已久的高效微调框架，GGUF + MLX 双路，Qwen4/DeepSeek-V4.1/MiniMax-H3/Gemma 4/FLUX 全跟上；三年老仓日更，Apache-2.0。
+  - 语言: Python | 星标: 81,213 (今日+181)
 
 - **[astral-sh/uv](https://github.com/astral-sh/uv)** - 极快的 Python 包与项目管理器 —— Rust 实现，把 pip/pip-tools/virtualenv/pyenv/poetry 职责收进单二进制，解析安装快一个数量级；fork 率仅 4.3% 说明没人拿去改、都在当默认工具用，3,078 open issues 是「被当生产依赖」的排队量；新项目已没必要从 pip + requirements.txt 起步。
   - 语言: Rust | 星标: 92,217
@@ -512,3 +528,4 @@
 - [2026-11-19.md](./daily/2026-11-19.md) - 今日精选
 - [2026-11-20.md](./daily/2026-11-20.md) - 今日精选
 - [2026-12-05.md](./daily/2026-12-05.md) - 今日精选
+- [2026-12-06.md](./daily/2026-12-06.md) - 今日精选
