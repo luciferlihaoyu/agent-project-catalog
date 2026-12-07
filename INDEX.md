@@ -1,6 +1,6 @@
 # GitHub 项目分类索引
 
-最后更新: 2026-12-06 (共 199 个项目)
+最后更新: 2026-12-07 (共 201 个项目)
 
 
 ## AI Speech & Local Tools (4)
@@ -89,7 +89,10 @@
 **[zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)** - 一个链接，一键出片 —— 开源 AI 视频剪辑桌面工具，把播客/访谈/课程等长视频自动剪成短视频，生成字幕/封面/发布文案，一次产出适配抖音/小红书/TikTok/Reels/Shorts；MIT + 17.3% 高 fork 率（真在改着用）、带 MCP 可按 agent 调用；与 MoneyPrinterTurbo 互补（造内容 vs 榨存量）。
   - 语言: Python | 星标: 11,219 (今日+126)
 
-## Agent Skills (34)
+## Agent Skills (35)
+
+- **[RinDig/icm-architect](https://github.com/RinDig/icm-architect)** - Agent skill：把任何流程/想法/问题设计成 ICM workspace（文件夹结构即 agent 架构），或把现有文件夹重构为 ICM workspace —— 零依赖、cp 进 skill 目录即用；今日 +2,723 全场增速第二，7.3k 星仅 16 open issues。⚠️ 最后推送 2026-10-24，热度远高于活跃度。
+  - 语言: Python | 星标: 7,309 (今日+2,723)
 
 - **[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)** - 品牌设计系统 DESIGN.md 合集 —— 一份 markdown 丢进项目，coding agent 就产出风格统一的 UI，专治 vibe coding 的审美短板；13.5 万星 + 11% fork 率真被嵌进工程，与 meta/astryx、Nutlope/hallmark 可叠加，MIT。
   - 语言: 无（文档/设计 token） | 星标: 134,814 (今日+1,600)
@@ -361,7 +364,10 @@
 - **[TheAlgorithms/Java](https://github.com/TheAlgorithms/Java)** - 十年不死算法教科书 —— 经典算法与数据结构全部 Java 实现，单文件单算法、结构规整，今天是代码模型微调/评测的高质量语料；2016 年至今 6.7 万星、fork 率 32.1%、仅 29 open issues，MIT。
   - 语言: Java | 星标: 67,018 (今日+51)
 
-## Ml Infra (17)
+## Ml Infra (18)
+
+- **[jesdga95/basalt](https://github.com/jesdga95/basalt)** - 专为 NVIDIA Blackwell 架构极致优化的本地推理引擎 —— 只押一代新硬件，换取新 Tensor Core 与显存带宽下的最高吞吐；两个月 3.4k 星、fork 率 18.1%、MIT，当日仍在推送。⚠️ 309 open issues 属高速磨合期，硬件换代即面临重写风险。
+  - 语言: C++ | 星标: 3,409 (今日+304)
 
 - **[Niko1221/Strata](https://github.com/Niko1221/Strata)** - 消费级硬件一键跑大模型 —— Windows/Linux/Mac 单包安装，Intel/AMD/NVIDIA/Apple 四家全支持；不到 3 个月 5.2 万星、今日 +804 本批增速第一，⚠️ 2,190 open issues 硬件长尾重、生产替代先看 issue 区，MIT。
   - 语言: C++ | 星标: 51,998 (今日+804)
@@ -529,3 +535,4 @@
 - [2026-11-20.md](./daily/2026-11-20.md) - 今日精选
 - [2026-12-05.md](./daily/2026-12-05.md) - 今日精选
 - [2026-12-06.md](./daily/2026-12-06.md) - 今日精选
+- [2026-12-07.md](./daily/2026-12-07.md) - 今日精选
