@@ -1,6 +1,6 @@
 # GitHub 项目分类索引
 
-最后更新: 2026-12-07 (共 201 个项目)
+最后更新: 2026-12-08 (共 207 个项目)
 
 
 ## AI Speech & Local Tools (4)
@@ -89,7 +89,7 @@
 **[zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)** - 一个链接，一键出片 —— 开源 AI 视频剪辑桌面工具，把播客/访谈/课程等长视频自动剪成短视频，生成字幕/封面/发布文案，一次产出适配抖音/小红书/TikTok/Reels/Shorts；MIT + 17.3% 高 fork 率（真在改着用）、带 MCP 可按 agent 调用；与 MoneyPrinterTurbo 互补（造内容 vs 榨存量）。
   - 语言: Python | 星标: 11,219 (今日+126)
 
-## Agent Skills (35)
+## Agent Skills (36)
 
 - **[RinDig/icm-architect](https://github.com/RinDig/icm-architect)** - Agent skill：把任何流程/想法/问题设计成 ICM workspace（文件夹结构即 agent 架构），或把现有文件夹重构为 ICM workspace —— 零依赖、cp 进 skill 目录即用；今日 +2,723 全场增速第二，7.3k 星仅 16 open issues。⚠️ 最后推送 2026-10-24，热度远高于活跃度。
   - 语言: Python | 星标: 7,309 (今日+2,723)
@@ -165,6 +165,10 @@
   - 语言: Shell | 星标: 3,576 (今日+90)
 - **[spotify/portal-ai-plugins](https://github.com/spotify/portal-ai-plugins)** - Spotify 官方 AI 应用门户插件体系脚手架 —— portal + AI plugins 架构的官方参考实现，Apache-2.0；3 个月 3 千星但 fork 率 7.7% 偏低，⚠️ 无描述无 topics、信息饥饿，建议观察 release 节奏再跟进。
   - 语言: TypeScript | 星标: 3,039 (今日+91)
+
+**[tt-a1i/archify](https://github.com/tt-a1i/archify)** - 把想法/计划/代码库变成可交互架构图或一页纸答案的 Agent Skill —— 10 种图型 + Architecture Diagnosis + Story 视频 + PR walkthrough，通吃 Claude Code/Codex/Cursor；8 个月 10.5 万星、fork 率 6.9%（当依赖嵌进工程）、Apache-2.0。⚠️ 十万星量级混杂大量收藏党，结论当草稿用别直接进决策文档；与 graphify、icm-architect 构成三种「结构理解」范式。
+  - 语言: JavaScript | 星标: 105,436 (今日+712)
+
 
 ## Agent Workflow (7)
 
@@ -255,7 +259,7 @@
 - **[withmarbleapp/os-taxonomy](https://github.com/withmarbleapp/os-taxonomy)** - Marble 出品的开源分类法，把分散的数据源、agent 输出、网页内容统一到一套可机读、可对齐的标签体系下。
   - 语言: JavaScript | 星标: 6,121 (今日+284)
 
-## Developer Tools (23)
+## Developer Tools (24)
 
 - **[figma/mcp-server-guide](https://github.com/figma/mcp-server-guide)** - Figma 官方 Dev Mode MCP server 配套指南 —— 教 coding agent 读设计稿结构产出代码，把「设计稿→代码」定性为 agent 官方场景；体量小（2.4k 星），⚠️ 协议未标注。
   - 语言: Python | 星标: 2,393 (今日+14)
@@ -313,6 +317,10 @@
 **[Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre)** - 面向 CI/CD 可靠性的开源 agent —— 流水线失败/告警洪水/值班响应收进一个自动分诊与根因定位的 CLI，接 Datadog/Grafana/GitLab CI；1.3 万星仅 **12 个 open issues** 工程收口极干净，fork 率 14.5% 说明有团队在改造成自家值班流程；SRE 是 agent 落地最值的格子（告警噪音纯消耗，自动分诊=直接省钱）。
   - 语言: Python | 星标: 13,123 (今日+38)
 
+**[jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)** - 把任意网站变成 CLI —— 让 AI agent 复用你已登录的浏览器会话直接调命令，而不是在 DOM 里猜点击；参数化/可 diff/可缓存/可重试，比纯 browser-use 稳一个量级，Playwright 底座、Apache-2.0；8 个月 3.2 万星。⚠️ 362 open issues 说明站点适配是长尾体力活，冷门站点别指望开箱即用；与 agent-browser、chrome-devtools-mcp 构成「agent 上网」三条路。
+  - 语言: JavaScript | 星标: 32,192 (今日+124)
+
+
 ## Games (3)
 
 - **[Meloong-Git/PCL](https://github.com/Meloong-Git/PCL)** - Plain Craft Launcher —— 中文 Minecraft 启动器：一键导入整合包、自动装模组/光影/版本、自动匹配 Java，自定义《PCL 分发有限许可》。
@@ -331,7 +339,7 @@
 - **[google-deepmind/mujoco](https://github.com/google-deepmind/mujoco)** - DeepMind 出品的多关节动力学通用物理仿真器 —— 机器人 RL 研究事实标准之一，具身智能浪潮核心仿真底座；Apache-2.0，最后推送即当日、维护极健康。
   - 语言: C++ | 星标: 16,418 (今日+41)
 
-## Learning (12)
+## Learning (14)
 
 - **[Universidade-Livre/ciencia-da-computacao](https://github.com/Universidade-Livre/ciencia-da-computacao)** - 葡语版计算机科学自学路线图（awesome-list）—— 巴西开源社区维护，结构可直接复用（数学→编程→系统→网络→数据库→项目），与 OSSU/中文路线图互补，说明该品类全球未饱和；4 年半 2.1 万星仅 10 issues，⚠️ 2026-05 后未更新。
   - 星标: 21,312 (今日+59)
@@ -364,7 +372,14 @@
 - **[TheAlgorithms/Java](https://github.com/TheAlgorithms/Java)** - 十年不死算法教科书 —— 经典算法与数据结构全部 Java 实现，单文件单算法、结构规整，今天是代码模型微调/评测的高质量语料；2016 年至今 6.7 万星、fork 率 32.1%、仅 29 open issues，MIT。
   - 语言: Java | 星标: 67,018 (今日+51)
 
-## Ml Infra (18)
+**[avelino/awesome-go](https://github.com/avelino/awesome-go)** - Go 生态框架/库/软件索引事实标准 —— 12 年维护、19.8 万星、open issues 稳定压在 100 以内，条目过时率远低于同行；结构化 + 许可证明确的清单可直接当 Go 依赖选型的 agent 检索语料，MIT。⚠️ 收录不等于质量背书。
+  - 语言: Go | 星标: 198,202 (今日+219)
+
+**[lukasz-madon/awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job)** - 远程工作职位与资源精选清单 —— 2015 年至今的「远程办公黄页」，按公司/招聘板/工具/社区分层，目录骨架可直接复用到垂直行业清单；今日 +1,780 全天增速第一，是求职压力在技术榜单上的显影。⚠️ 最后推送停在 2026-09-21、协议未标注，引用前自行核实条目。
+  - 星标: 54,263 (今日+1,780)
+
+
+## Ml Infra (19)
 
 - **[jesdga95/basalt](https://github.com/jesdga95/basalt)** - 专为 NVIDIA Blackwell 架构极致优化的本地推理引擎 —— 只押一代新硬件，换取新 Tensor Core 与显存带宽下的最高吞吐；两个月 3.4k 星、fork 率 18.1%、MIT，当日仍在推送。⚠️ 309 open issues 属高速磨合期，硬件换代即面临重写风险。
   - 语言: C++ | 星标: 3,409 (今日+304)
@@ -407,6 +422,10 @@
   - 语言: Zig | 星标: 1,938 (今日+54)
 - **[ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp)** - 本地 LLM 推理的绝对基线 —— GGUF 量化 + ggml 后端已成事实标准，硬件覆盖 x86/ARM/Metal/Vulkan/CUDA 全谱，所有推理新秀的公共分母；三年半日更，13 万星仍在榜，MIT。
   - 语言: C++ | 星标: 134,556 (今日+176)
+
+- **[magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)** - 把模型权重摊到 GPU/RAM/SSD 三级存储的开源推理引擎 —— 显存不够自动把冷层换到内存与磁盘，Apple Silicon / NVIDIA / AMD / Intel / 纯 CPU 全覆盖，普通 Mac 与 PC 也能跑中大模型；Rust 实现、6 个月 11.7k 星、当日仍在推送，Apache-2.0。⚠️ SSD 换页放大首 token 延迟，适合交互式低频推理而非高并发服务。
+  - 语言: Rust | 星标: 11,767 (今日+1,026)
+
 
 ## Programming Languages (5)
 
@@ -452,7 +471,7 @@
 - **[NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra)** - Ghidra is a software reverse engineering (SRE) framework...
   - 语言: Java | 星标: 87,505 (今日+1,008)
 
-## System Tools (18)
+## System Tools (19)
 
 - **[ravindu644/Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS)** - Android/Linux 上的轻量 LXC 式容器运行时 —— 在 root 后的手机上用 namespace + 内核能力**原生跑完整 Linux 发行版**，与 Termux 用户态方案路线不同；10 个月 3 千星、仅 5 issues，topics 带 kernelsu/rooting；⚠️ GPL-3.0 强传染，刷机风险与保修自担。
   - 语言: Kotlin | 星标: 3,075 (今日+135)
@@ -497,6 +516,10 @@
 **[XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3)** - 「下载器的集大成者」—— Python asyncio 跨平台下载管理器，HTTP/多线程/BT/磁力通吃 + Fluent Design 界面，单仓库替代一堆零散小工具；三年老仓 12.7 千星仅 88 open issues，维护干净度罕见；⚠️ GPL-3.0 强传染、BT 功能自行确认地区合规。
   - 语言: Python | 星标: 12,708 (今日+341)
 
+**[flectar/mail](https://github.com/flectar/mail)** - 从零为速度重写的跨平台邮件客户端 —— 原生性能、瞬间启动、闲置内存约 20MB，另含 CalDAV 日历与通讯录，目标是本地个人信息管理一体化；Rust、3 个月 3k 星、当日仍在推送、52 issues 早期卫生良好。⚠️ AGPL-3.0 分发/托管前过法务，IMAP/Exchange/CalDAV 协议完整性待实测。
+  - 语言: Rust | 星标: 3,002 (今日+270)
+
+
 ## 每日精选归档
 
 - [2026-10-15.md](./daily/2026-10-15.md) - 今日精选
@@ -536,3 +559,4 @@
 - [2026-12-05.md](./daily/2026-12-05.md) - 今日精选
 - [2026-12-06.md](./daily/2026-12-06.md) - 今日精选
 - [2026-12-07.md](./daily/2026-12-07.md) - 今日精选
+- [2026-12-08.md](./daily/2026-12-08.md) - 今日精选
