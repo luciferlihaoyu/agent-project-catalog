@@ -1,6 +1,6 @@
 # GitHub 项目分类索引
 
-最后更新: 2026-12-08 (共 207 个项目)
+最后更新: 2026-12-09 (共 216 个项目)
 
 
 ## AI Speech & Local Tools (4)
@@ -67,6 +67,19 @@
 
 **[toeverything/AFFiNE](https://github.com/toeverything/AFFiNE)** - Notion + Miro 的开源合体 —— 文档/白板/数据库三形态互通，CRDT 真多人协作、离线可编辑、隐私优先可自托管 + Electron 桌面端；四年项目进入成熟期，842 issues 属大型协作软件常态；⚠️ 协议 NOASSERTION，二次商业发行前看授权。
   - 语言: TypeScript | 星标: 75,167 (今日+182)
+
+## Cloud Native (5)
+
+- **[helm/helm](https://github.com/helm/helm)** - The Kubernetes Package Manager —— K8s 包管理事实标准，Chart 版本化/参数化/可回滚；Argo CD、Flux、Rancher 全部以它为分发单元；fork 率 26% 是「必装基建」的典型特征，Apache-2.0。
+  - 语言: Go | 星标: 30,729 (今日+23)
+- **[fluxcd/flux2](https://github.com/fluxcd/flux2)** - GitOps Toolkit 驱动的 K8s 持续交付 —— Git 仓库即集群唯一真相源，控制器自动收敛到声明状态；与 Argo CD 并列双雄，走纯控制器/全声明式路线，组件按需装、资源占用低，Apache-2.0。
+  - 语言: Go | 星标: 8,699 (今日+13)
+- **[rancher/rancher](https://github.com/rancher/rancher)** - 容器管理平台 —— 多集群 K8s 纳管 + RBAC + 监控 + 应用商店 + 边缘（K3s/Fleet）一条龙，多云管不过来时的开源答案；⚠️ 3,419 open issues 属大平台常态，上线锁版本，Apache-2.0。
+  - 语言: Go | 星标: 26,216 (今日+14)
+- **[goharbor/harbor](https://github.com/goharbor/harbor)** - CNCF 毕业的开源容器镜像仓库 —— 不止存镜像：RBAC + Trivy 漏洞扫描 + Cosign 签名 + 复制/保留策略一体的 OCI 制品安全治理，供应链安全最低成本落地，Apache-2.0 可商用。
+  - 语言: Go | 星标: 30,034 (今日+24)
+- **[grafana/loki](https://github.com/grafana/loki)** - Like Prometheus, but for logs —— 只索引标签不索引正文的日志聚合，LogQL 查询，成本比全文索引低一个数量级，与 Grafana 零成本打通；⚠️ AGPL-3.0，做 SaaS 对外提供需评估开源义务。
+  - 语言: Go | 星标: 29,525 (今日+29)
 
 ## Content Creation (8)
 
@@ -259,7 +272,7 @@
 - **[withmarbleapp/os-taxonomy](https://github.com/withmarbleapp/os-taxonomy)** - Marble 出品的开源分类法，把分散的数据源、agent 输出、网页内容统一到一套可机读、可对齐的标签体系下。
   - 语言: JavaScript | 星标: 6,121 (今日+284)
 
-## Developer Tools (24)
+## Developer Tools (25)
 
 - **[figma/mcp-server-guide](https://github.com/figma/mcp-server-guide)** - Figma 官方 Dev Mode MCP server 配套指南 —— 教 coding agent 读设计稿结构产出代码，把「设计稿→代码」定性为 agent 官方场景；体量小（2.4k 星），⚠️ 协议未标注。
   - 语言: Python | 星标: 2,393 (今日+14)
@@ -286,6 +299,9 @@
   - 语言: Python | 星标: 147,304 (今日+808)
 - **[The-PR-Agent/pr-agent](https://github.com/The-PR-Agent/pr-agent)** - 开源 PR Reviewer 鼻祖 —— AI 自动审 PR（描述/改进建议/提问），支持自托管与任意模型（含 Ollama）；"去 Qodo 化"独立运营新起点，MIT。
   - 语言: Python | 星标: 14,756 (今日+280)
+
+- **[prettier/prettier](https://github.com/prettier/prettier)** - 有主见的代码格式化器 —— 不给选项直接重排，把风格争论从团队会议里删除；ESLint/VSCode/CI 全链默认集成，10 年仍是新建 JS 项目第一件事，MIT；⚠️ 面对 Biome/Oxc 等 Rust 系替代竞争。
+  - 语言: JavaScript | 星标: 52,670 (今日+19)
 
 - **[D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling)** - 自适应反爬的 Python 爬虫框架 —— 单请求到全站爬取一个 API 搞定、页面结构变更自动重定位，BSD-3-Clause；两年 9.3 万星、open issues 仅 9 个，维护干净度罕见。
   - 语言: Python | 星标: 92,855 (今日+706)
@@ -339,13 +355,16 @@
 - **[google-deepmind/mujoco](https://github.com/google-deepmind/mujoco)** - DeepMind 出品的多关节动力学通用物理仿真器 —— 机器人 RL 研究事实标准之一，具身智能浪潮核心仿真底座；Apache-2.0，最后推送即当日、维护极健康。
   - 语言: C++ | 星标: 16,418 (今日+41)
 
-## Learning (14)
+## Learning (15)
 
 - **[Universidade-Livre/ciencia-da-computacao](https://github.com/Universidade-Livre/ciencia-da-computacao)** - 葡语版计算机科学自学路线图（awesome-list）—— 巴西开源社区维护，结构可直接复用（数学→编程→系统→网络→数据库→项目），与 OSSU/中文路线图互补，说明该品类全球未饱和；4 年半 2.1 万星仅 10 issues，⚠️ 2026-05 后未更新。
   - 星标: 21,312 (今日+59)
 
 - **[MichaelCade/90DaysOfDevOps](https://github.com/MichaelCade/90DaysOfDevOps)** - 90 天 DevOps 公开学习计划 —— 三年沉淀成结构化学习地图（K8s/Terraform/Ansible/网络/备份），配套网站；⚠️ 2026-06 后停更、协议自定义，路线图向仍有效。
   - 语言: Shell | 星标: 30,420 (今日+97)
+
+- **[rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch)** - 从零学 AI 工程的实战课 —— 分阶段可跑实现覆盖数据/训练/推理/Agent/CV，以可交付项目收尾；9 个月破 8 万星、fork 率 18.1%（真在改）而 issues 仅 76，当前同类里活跃度最高，MIT。
+  - 语言: Python | 星标: 82,385 (今日+219)
 
 - **[jingyaogong/minimind](https://github.com/jingyaogong/minimind)** - 2 小时从零训出 64M 参数 LLM 的教学级全链路实现 —— 预训练→SFT→LoRA→评测→推理一条龙，单卡消费级硬件跑完，数据/分词器/训练脚本全开源无黑盒；fork 率 13.1% 真被拿去改参数重跑，Apache-2.0，仅 64 open issues；⚠️ 最后推送 2026-10-27 偏慢，当原理教材用。
   - 语言: Python | 星标: 65,966 (今日+192)
@@ -471,7 +490,10 @@
 - **[NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra)** - Ghidra is a software reverse engineering (SRE) framework...
   - 语言: Java | 星标: 87,505 (今日+1,008)
 
-## System Tools (19)
+## System Tools (20)
+
+- **[zeux/meshoptimizer](https://github.com/zeux/meshoptimizer)** - 让网格更小渲染更快的 C++ 优化库 —— 顶点缓存重排/索引压缩/LOD 简化/网格编码四件套，无依赖易集成；10 年老牌杀器，全库仅 6 open issues（今日清单工程健康度第一），three.js/游戏引擎/3D 电商通吃，MIT。
+  - 语言: C++ | 星标: 9,311 (今日+27)
 
 - **[ravindu644/Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS)** - Android/Linux 上的轻量 LXC 式容器运行时 —— 在 root 后的手机上用 namespace + 内核能力**原生跑完整 Linux 发行版**，与 Termux 用户态方案路线不同；10 个月 3 千星、仅 5 issues，topics 带 kernelsu/rooting；⚠️ GPL-3.0 强传染，刷机风险与保修自担。
   - 语言: Kotlin | 星标: 3,075 (今日+135)
@@ -520,6 +542,11 @@
   - 语言: Rust | 星标: 3,002 (今日+270)
 
 
+## Dev 合规 (1)
+
+- **[elastic/elasticsearch](https://github.com/elastic/elasticsearch)** - 分布式搜索/日志分析引擎 —— 全文检索 + 聚合 + kNN 向量检索一体，企业搜索十几年默认答案；⚠️ 协议 NOASSERTION（Elastic License 2.0 / SSPL，非 OSI 开源），托管对外服务需商业授权，纯开源需求看 OpenSearch 分叉。
+  - 语言: Java | 星标: 79,093 (今日+18)
+
 ## 每日精选归档
 
 - [2026-10-15.md](./daily/2026-10-15.md) - 今日精选
@@ -560,3 +587,4 @@
 - [2026-12-06.md](./daily/2026-12-06.md) - 今日精选
 - [2026-12-07.md](./daily/2026-12-07.md) - 今日精选
 - [2026-12-08.md](./daily/2026-12-08.md) - 今日精选
+- [2026-12-09.md](./daily/2026-12-09.md) - 今日精选
