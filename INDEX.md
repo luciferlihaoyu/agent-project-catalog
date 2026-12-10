@@ -1,6 +1,6 @@
 # GitHub 项目分类索引
 
-最后更新: 2026-12-09 (共 216 个项目)
+最后更新: 2026-12-10 (共 221 个项目)
 
 
 ## AI Speech & Local Tools (4)
@@ -183,7 +183,10 @@
   - 语言: JavaScript | 星标: 105,436 (今日+712)
 
 
-## Agent Workflow (7)
+## Agent Workflow (8)
+
+- **[langbot-app/LangBot](https://github.com/langbot-app/LangBot)** - 生产级多平台智能机器人开发平台 —— 把「哪个 IM + 哪个模型 + 哪个编排」做成可插拔矩阵，一套 agent 同时上 Discord/Slack/LINE/Telegram/微信（企微、公众号）/飞书/钉钉/QQ/Matrix；上游接 ChatGPT/DeepSeek/Dify/n8n/Coze/Claude/Gemini/Ollama/Kimi 甚至 openclaw、hermes agent；2022 年立项至今每日推送，Apache-2.0，74 open issues 对 2 万星极干净。
+  - 语言: Python | 星标: 20,611 (今日+265)
 
 - **[punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)** - MCP server 的目录总集 —— 事实上的 MCP 生态索引（配 Glama 在线目录检索），98k 星是入口级位置；4,768 open issues 暴露真实痛点：**没人能判断上万个 server 里哪个是活的、安全的**，这个位置的下一波机会在筛选/评分/供应链审计而非「再收录一个」；收录型仓库无代码可跑。
   - 星标: 98,025
@@ -196,7 +199,13 @@
 - **[Apollo-11](https://github.com/chrislgarry/Apollo-11)** - 阿波罗11号引导计算机（AGC）的原始源代码，登月计划的蓝图。
   - 语言: Assembly | 星标: 74,257
 
-## Ai Agents (23)
+## Ai Agents (25)
+
+- **[hindsightai/hindsight](https://github.com/hindsightai/hindsight)** - 给 agent 的「会学习的记忆」—— 不是一次性写入的向量仓库，而是记录 → 检索 → 使用结果反馈回排序/权重的闭环；13 个月 6.84 万星、当日 +1,573 全场第一，fork 率 12% 真在被集成，MIT、209 issues（0.31%）工程卫生上游。赛道痛点抓得准：记忆的问题不是「存不下」，是「记错了还在用」。
+  - 语言: Python | 星标: 68,352 (今日+1,573)
+
+- **[PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)** - 桌面端「本地 AI 全家桶」—— 聊天 + 出图 + 出视频 + coding agent 打包成一个 App，Windows/Linux 双击即用，明确 no Docker / no terminal / no cloud；9 个月 6.3 千星、仅 42 open issues，卖的不是模型能力而是把运维复杂度从用户身上拿走；⚠️ AGPL-3.0，二次分发/托管前过法务。
+  - 语言: TypeScript | 星标: 6,331 (今日+504)
 
 - **[andrewyng/openworker](https://github.com/andrewyng/openworker)** - 吴恩达下场的 agent 工作台 —— 4 个半月 2 万星、今日 +297 全场增速第一，MIT、fork 率 14.5% 真有人在改；⚠️ 仓库**无描述无 topics** 信息饥饿，差异化得自己读代码，459 issues 队列偏长。
   - 语言: Python | 星标: 20,412 (今日+297)
@@ -259,7 +268,10 @@
 - **[ifixai-ai/iFixAi](https://github.com/ifixai-ai/iFixAi)** - Independent Auditing of AI Agents. Run by human or the agent itself, to answer the most crucial ques...
   - 语言: Python | 星标: 27,409 (今日+2,109)
 
-## Data Intelligence (4)
+## Data Intelligence (5)
+
+- **[ethanplusai/sellbird](https://github.com/ethanplusai/sellbird)** - 跑在你自己 Claude/ChatGPT 套餐上的开源销售外呼平台 —— 找公司 → 找决策人 → 验证邮箱 → 写个性化冷邮件 → 发送 → 处理回信全流程 agent 化；fork 率 20.5% 当日最高（真拿去改着用），不另卖 API 而是复用已有订阅；⚠️ AGPL-3.0 + 冷邮件反垃圾合规自担，150 issues（1.53%）说明边角多。
+  - 语言: Python | 星标: 9,802 (今日+264)
 
 - **[ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis)** - LLM 驱动的多市场股票智能分析系统 —— 多源行情 + 实时新闻 + 决策看板 + 自动推送，零成本定时运行，原生支持 A 股，MIT；10 个月 68.8k 星、fork 率 81.9% 被大量实跑；⚠️ LLM 分析 ≠ 投资建议。
   - 语言: Python | 星标: 68,846 (今日+506)
@@ -355,7 +367,10 @@
 - **[google-deepmind/mujoco](https://github.com/google-deepmind/mujoco)** - DeepMind 出品的多关节动力学通用物理仿真器 —— 机器人 RL 研究事实标准之一，具身智能浪潮核心仿真底座；Apache-2.0，最后推送即当日、维护极健康。
   - 语言: C++ | 星标: 16,418 (今日+41)
 
-## Learning (15)
+## Learning (16)
+
+- **[XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook)** - 「AI 副业赚钱大集合」—— 中文 AI 副业项目/案例/工具选型汇编，带英文版；2 年 9.7 千星仅 18 open issues，维护者筛得严、噪声低；价值在选题与案例筛选而非代码，当目录用别当教程用，⚠️ 收益数字有幸存者偏差。
+  - 语言: CSS | 星标: 9,697 (今日+232)
 
 - **[Universidade-Livre/ciencia-da-computacao](https://github.com/Universidade-Livre/ciencia-da-computacao)** - 葡语版计算机科学自学路线图（awesome-list）—— 巴西开源社区维护，结构可直接复用（数学→编程→系统→网络→数据库→项目），与 OSSU/中文路线图互补，说明该品类全球未饱和；4 年半 2.1 万星仅 10 issues，⚠️ 2026-05 后未更新。
   - 星标: 21,312 (今日+59)
@@ -588,3 +603,4 @@
 - [2026-12-07.md](./daily/2026-12-07.md) - 今日精选
 - [2026-12-08.md](./daily/2026-12-08.md) - 今日精选
 - [2026-12-09.md](./daily/2026-12-09.md) - 今日精选
+- [2026-12-10.md](./daily/2026-12-10.md) - 今日精选
