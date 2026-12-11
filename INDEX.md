@@ -1,6 +1,6 @@
 # GitHub 项目分类索引
 
-最后更新: 2026-12-10 (共 221 个项目)
+最后更新: 2026-12-11 (共 226 个项目)
 
 
 ## AI Speech & Local Tools (4)
@@ -102,7 +102,10 @@
 **[zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)** - 一个链接，一键出片 —— 开源 AI 视频剪辑桌面工具，把播客/访谈/课程等长视频自动剪成短视频，生成字幕/封面/发布文案，一次产出适配抖音/小红书/TikTok/Reels/Shorts；MIT + 17.3% 高 fork 率（真在改着用）、带 MCP 可按 agent 调用；与 MoneyPrinterTurbo 互补（造内容 vs 榨存量）。
   - 语言: Python | 星标: 11,219 (今日+126)
 
-## Agent Skills (36)
+## Agent Skills (37)
+
+- **[forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills)** - Salesforce 官方 agent skills 合集 —— 为 Agentforce Vibes 优化的应用构建技能包，声明兼容所有 AI 工具，Apache-2.0；仅 1.3k 星但 fork 率 33.8% 全场最高，典型「内部/合作方拿去改」的厂商型仓库；价值不在热度，在你是否用这朵云，以及它是「企业级 skills 如何组织」的参考样本。
+  - 语言: Python | 星标: 1,344 (今日+6)
 
 - **[RinDig/icm-architect](https://github.com/RinDig/icm-architect)** - Agent skill：把任何流程/想法/问题设计成 ICM workspace（文件夹结构即 agent 架构），或把现有文件夹重构为 ICM workspace —— 零依赖、cp 进 skill 目录即用；今日 +2,723 全场增速第二，7.3k 星仅 16 open issues。⚠️ 最后推送 2026-10-24，热度远高于活跃度。
   - 语言: Python | 星标: 7,309 (今日+2,723)
@@ -199,7 +202,13 @@
 - **[Apollo-11](https://github.com/chrislgarry/Apollo-11)** - 阿波罗11号引导计算机（AGC）的原始源代码，登月计划的蓝图。
   - 语言: Assembly | 星标: 74,257
 
-## Ai Agents (25)
+## Ai Agents (27)
+
+- **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** - Nous Research 的通用 agent 宿主 —— 口号只有「The agent that grows with you」，270k 星 / 61.7k fork，topics 同时列 anthropic、openai、claude-code、codex，刻意不锁定任何模型，抢的是 harness 位置而非跑分；fork 率 22.8% 说明大量团队拿来当自家 agent 底座；⚠️ NOASSERTION 协议 + 55,294 open issues，上生产前必须摸清分诊质量。
+  - 语言: Python | 星标: 270,227 (今日+384)
+
+- **[MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code)** - MiniMax 官方开源的 coding harness —— 主题直写「在成本与注意力约束下交付智能」，把省钱与上下文不塞爆当工程目标，MIT 可商用；模型厂自己下场做 harness 是明确信号：卖 token 不如卖工作流，对做 coding agent 的团队是可直接对照的工程样本（上下文压缩/工具选择/失败重试）。
+  - 语言: TypeScript | 星标: 2,989 (今日+201)
 
 - **[hindsightai/hindsight](https://github.com/hindsightai/hindsight)** - 给 agent 的「会学习的记忆」—— 不是一次性写入的向量仓库，而是记录 → 检索 → 使用结果反馈回排序/权重的闭环；13 个月 6.84 万星、当日 +1,573 全场第一，fork 率 12% 真在被集成，MIT、209 issues（0.31%）工程卫生上游。赛道痛点抓得准：记忆的问题不是「存不下」，是「记错了还在用」。
   - 语言: Python | 星标: 68,352 (今日+1,573)
@@ -268,7 +277,10 @@
 - **[ifixai-ai/iFixAi](https://github.com/ifixai-ai/iFixAi)** - Independent Auditing of AI Agents. Run by human or the agent itself, to answer the most crucial ques...
   - 语言: Python | 星标: 27,409 (今日+2,109)
 
-## Data Intelligence (5)
+## Data Intelligence (6)
+
+- **[koala73/worldmonitor](https://github.com/koala73/worldmonitor)** - 开源实时全球情报面板 —— 地缘政治/冲突/航运咽喉/市场/国家风险合成一屏，同时提供 Dashboard + REST API + MCP server，把自己从「人看的板子」变成「agent 可调用的世界状态源」；不到一年 9.2 万星、fork 率 15.7%，今日 +239；⚠️ AGPL-3.0，对外托管需评估开源义务，数据源合规自核。
+  - 语言: TypeScript | 星标: 92,275 (今日+239)
 
 - **[ethanplusai/sellbird](https://github.com/ethanplusai/sellbird)** - 跑在你自己 Claude/ChatGPT 套餐上的开源销售外呼平台 —— 找公司 → 找决策人 → 验证邮箱 → 写个性化冷邮件 → 发送 → 处理回信全流程 agent 化；fork 率 20.5% 当日最高（真拿去改着用），不另卖 API 而是复用已有订阅；⚠️ AGPL-3.0 + 冷邮件反垃圾合规自担，150 issues（1.53%）说明边角多。
   - 语言: Python | 星标: 9,802 (今日+264)
@@ -284,7 +296,10 @@
 - **[withmarbleapp/os-taxonomy](https://github.com/withmarbleapp/os-taxonomy)** - Marble 出品的开源分类法，把分散的数据源、agent 输出、网页内容统一到一套可机读、可对齐的标签体系下。
   - 语言: JavaScript | 星标: 6,121 (今日+284)
 
-## Developer Tools (25)
+## Developer Tools (26)
+
+- **[zed-industries/gpui](https://github.com/zed-industries/gpui)** - Zed 编辑器的 GPU UI 框架独立开源 —— immediate + retained 混合渲染，不走 WebView 直接 GPU 绘制，2022 年建仓起就在 Zed 内实战；首日进榜今日 +948 全场第一档，但 fork 率仅 3.2% 说明还在「看+学」阶段；Rust 桌面生态最有力的「抢 Electron 体验」候选（topics 已铺 mobile），⚠️ NOASSERTION + 267 issues，适合预研/内部工具而非直接压核心生产。
+  - 语言: Rust | 星标: 4,535 (今日+948)
 
 - **[figma/mcp-server-guide](https://github.com/figma/mcp-server-guide)** - Figma 官方 Dev Mode MCP server 配套指南 —— 教 coding agent 读设计稿结构产出代码，把「设计稿→代码」定性为 agent 官方场景；体量小（2.4k 星），⚠️ 协议未标注。
   - 语言: Python | 星标: 2,393 (今日+14)
@@ -604,3 +619,4 @@
 - [2026-12-08.md](./daily/2026-12-08.md) - 今日精选
 - [2026-12-09.md](./daily/2026-12-09.md) - 今日精选
 - [2026-12-10.md](./daily/2026-12-10.md) - 今日精选
+- [2026-12-11.md](./daily/2026-12-11.md) - 今日精选
