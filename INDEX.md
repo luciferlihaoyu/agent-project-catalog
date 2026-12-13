@@ -1,6 +1,6 @@
 # GitHub 项目分类索引
 
-最后更新: 2026-12-11 (共 226 个项目)
+最后更新: 2026-12-13 (共 230 个项目)
 
 
 ## AI Speech & Local Tools (4)
@@ -202,7 +202,10 @@
 - **[Apollo-11](https://github.com/chrislgarry/Apollo-11)** - 阿波罗11号引导计算机（AGC）的原始源代码，登月计划的蓝图。
   - 语言: Assembly | 星标: 74,257
 
-## Ai Agents (27)
+## Ai Agents (28)
+
+- **[weave-os/router](https://github.com/weave-os/router)** - agentic systems 的模型路由器 —— 每个 prompt <50ms 路由到最合适的模型，仅改一个 endpoint（OpenAI 兼容）省 40-70% 成本，Apache-2.0、当日仍在推送；topics 直写 claude-code/codex，面向 coding agent 账单痛点；⚠️ 491 open issues 偏多，路由决策质量直接决定省不省钱，先小流量灰度再全量。
+  - 语言: Go | 星标: 6,307 (今日+293)
 
 - **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** - Nous Research 的通用 agent 宿主 —— 口号只有「The agent that grows with you」，270k 星 / 61.7k fork，topics 同时列 anthropic、openai、claude-code、codex，刻意不锁定任何模型，抢的是 harness 位置而非跑分；fork 率 22.8% 说明大量团队拿来当自家 agent 底座；⚠️ NOASSERTION 协议 + 55,294 open issues，上生产前必须摸清分诊质量。
   - 语言: Python | 星标: 270,227 (今日+384)
@@ -364,7 +367,10 @@
   - 语言: JavaScript | 星标: 32,192 (今日+124)
 
 
-## Games (3)
+## Games (4)
+
+- **[PathOfBuildingCommunity/PathOfBuilding-PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2)** - 流放之路 2 构建模拟器社区版 —— 老牌 Path of Building 生态的 PoE2 分支，天赋树/DPS/装备离线精确计算；fork 率 41.5% 全批最高（玩家深度参与改公式），游戏工具生态天花板由社区深度决定的样本；⚠️ 协议 NOASSERTION。
+  - 语言: Lua | 星标: 2,198 (今日+108)
 
 - **[Meloong-Git/PCL](https://github.com/Meloong-Git/PCL)** - Plain Craft Launcher —— 中文 Minecraft 启动器：一键导入整合包、自动装模组/光影/版本、自动匹配 Java，自定义《PCL 分发有限许可》。
   - 语言: Visual Basic .NET | 星标: 8,692 (今日+119)
@@ -490,7 +496,10 @@
 - **[rust-lang/rust](https://github.com/rust-lang/rust)** - Empowering everyone to build reliable and efficient software....
   - 语言: Rust | 星标: 120,031 (今日+207)
 
-## Security Ai (8)
+## Security Ai (9)
+
+- **[BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)** - AI 自主渗透测试系统的社区延续版（Autumn-27/ARTEX 接棒）—— self-hosted、模型无关、发现带证据链（evidence-backed findings，专治安全领域 LLM 幻觉报告）；两个月 3.9 万星、fork 率 36.6%，与本目录已收录原版 mhtsec/ARTEX 互为印证，「AI 自主渗透」需求侧真实旺盛；⚠️ 仅限合法授权测试，AGPL-3.0。
+  - 语言: Go | 星标: 39,268 (今日+1,090)
 
 - **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** - 红队自主渗透测试 agent —— 「侦察→验证→利用」压成流水线，Apache-2.0；fork 率 20.2% 当日新收录最高档，**仅 5 个 open issues**、当天仍在推送，工程收口远超同赛道爆发型选手；⚠️ 仅限合法授权测试。
   - 语言: Python | 星标: 7,186 (今日+28)
@@ -520,7 +529,10 @@
 - **[NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra)** - Ghidra is a software reverse engineering (SRE) framework...
   - 语言: Java | 星标: 87,505 (今日+1,008)
 
-## System Tools (20)
+## System Tools (21)
+
+- **[twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)** - 跨平台成人内容聚合客户端 —— 图集/视频/音声/小说/游戏资源聚合搜索、排行榜、订阅追更、离线下载与隐私保护；今日 +1,618 全场增速第一、两个月近万星仅 32 open issues；⚠️ 纯现象观察收录不作使用推荐，内容合规风险自担，AGPL-3.0。
+  - 语言: TypeScript | 星标: 9,870 (今日+1,618)
 
 - **[zeux/meshoptimizer](https://github.com/zeux/meshoptimizer)** - 让网格更小渲染更快的 C++ 优化库 —— 顶点缓存重排/索引压缩/LOD 简化/网格编码四件套，无依赖易集成；10 年老牌杀器，全库仅 6 open issues（今日清单工程健康度第一），three.js/游戏引擎/3D 电商通吃，MIT。
   - 语言: C++ | 星标: 9,311 (今日+27)
@@ -620,3 +632,4 @@
 - [2026-12-09.md](./daily/2026-12-09.md) - 今日精选
 - [2026-12-10.md](./daily/2026-12-10.md) - 今日精选
 - [2026-12-11.md](./daily/2026-12-11.md) - 今日精选
+- [2026-12-13.md](./daily/2026-12-13.md) - 今日精选
