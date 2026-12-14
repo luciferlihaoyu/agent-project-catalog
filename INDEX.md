@@ -1,6 +1,6 @@
 # GitHub 项目分类索引
 
-最后更新: 2026-12-13 (共 230 个项目)
+最后更新: 2026-12-14 (共 235 个项目)
 
 
 ## AI Speech & Local Tools (4)
@@ -25,7 +25,10 @@
 - **[kornia/kornia](https://github.com/kornia/kornia)** - 面向 Spatial AI 的几何计算机视觉库 —— 经典 CV 算法 tensor 化进 PyTorch，可微分可 GPU，机器人/AR 热潮带量，Apache-2.0。
   - 语言: Python | 星标: 11,786 (今日+101)
 
-## Backend Platform (16)
+## Backend Platform (17)
+
+- **[abhinavxd/libredesk](https://github.com/abhinavxd/libredesk)** - 单二进制自托管客服台 —— 轻量替代 Intercom/Zendesk/Chatwoot，对话与数据留在自己服务器，Go 单二进制部署运维成本极低，topics 已带 ai-agent/customer-support-automation，AGPL-3.0（⚠️ 对外托管前过法务）。
+  - 语言: Go | 星标: 4,203 (今日+134)
 
 - **[ArnasDon/wacrm](https://github.com/ArnasDon/wacrm)** - 自托管 WhatsApp CRM 模板 —— 共享收件箱/联系人/销售管道/群发/no-code 自动化，Next.js 实现、fork 改品牌即用；fork 数 7,356 反超 3,270 星标，垂直模板商用价值的真实信号，MIT。
   - 语言: TypeScript | 星标: 3,270 (今日+167)
@@ -202,7 +205,10 @@
 - **[Apollo-11](https://github.com/chrislgarry/Apollo-11)** - 阿波罗11号引导计算机（AGC）的原始源代码，登月计划的蓝图。
   - 语言: Assembly | 星标: 74,257
 
-## Ai Agents (28)
+## Ai Agents (29)
+
+- **[MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI)** - 完全离线运行的私有 AI agent 框架 —— 面向强监管团队与「AI 只跑我自己电脑上」的人群，air-gapped 是显式卖点，MIT 商用友好；fork 率 18.5% 本批最高档（真被拿去改）；⚠️ 198 open issues 偏多，上生产先看 issue 分诊质量。
+  - 语言: Python | 星标: 10,284 (今日+31)
 
 - **[weave-os/router](https://github.com/weave-os/router)** - agentic systems 的模型路由器 —— 每个 prompt <50ms 路由到最合适的模型，仅改一个 endpoint（OpenAI 兼容）省 40-70% 成本，Apache-2.0、当日仍在推送；topics 直写 claude-code/codex，面向 coding agent 账单痛点；⚠️ 491 open issues 偏多，路由决策质量直接决定省不省钱，先小流量灰度再全量。
   - 语言: Go | 星标: 6,307 (今日+293)
@@ -434,7 +440,10 @@
   - 星标: 54,263 (今日+1,780)
 
 
-## Ml Infra (19)
+## Ml Infra (20)
+
+- **[AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)** - 本地推理的「合脚尺」—— 一条命令扫硬件，从几百个模型×providers 组合里直接告诉你哪些跑得动，占住本地 AI 链路（选型→下载→运行）最靠前的一格，与 Strata/colibri/llama.cpp 互补，Rust + MIT。
+  - 语言: Rust | 星标: 40,188 (今日+202)
 
 - **[jesdga95/basalt](https://github.com/jesdga95/basalt)** - 专为 NVIDIA Blackwell 架构极致优化的本地推理引擎 —— 只押一代新硬件，换取新 Tensor Core 与显存带宽下的最高吞吐；两个月 3.4k 星、fork 率 18.1%、MIT，当日仍在推送。⚠️ 309 open issues 属高速磨合期，硬件换代即面临重写风险。
   - 语言: C++ | 星标: 3,409 (今日+304)
@@ -496,7 +505,10 @@
 - **[rust-lang/rust](https://github.com/rust-lang/rust)** - Empowering everyone to build reliable and efficient software....
   - 语言: Rust | 星标: 120,031 (今日+207)
 
-## Security Ai (9)
+## Security Ai (10)
+
+- **[KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)** - AI 渗透测试员，专盯 Web 应用与 API —— 分析源码、定位攻击面、真跑 exploit「证明可利用」，定位是 CI/CD 里的 DevSecOps 闸门而非一次性扫描器；5.3 万星仅 28 open issues 工程收口罕见地干净；⚠️ AGPL-3.0、仅限合法授权测试。
+  - 语言: TypeScript | 星标: 53,399 (今日+83)
 
 - **[BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)** - AI 自主渗透测试系统的社区延续版（Autumn-27/ARTEX 接棒）—— self-hosted、模型无关、发现带证据链（evidence-backed findings，专治安全领域 LLM 幻觉报告）；两个月 3.9 万星、fork 率 36.6%，与本目录已收录原版 mhtsec/ARTEX 互为印证，「AI 自主渗透」需求侧真实旺盛；⚠️ 仅限合法授权测试，AGPL-3.0。
   - 语言: Go | 星标: 39,268 (今日+1,090)
@@ -520,7 +532,10 @@
 - **[openai/codex-security](https://github.com/openai/codex-security)** - OpenAI 官方安全 CLI + TypeScript SDK —— 不止扫漏洞，还强调 validate（证明可利用）+ fix（直接给补丁）压误报，一行接进 CI 或用 SDK 批量扫，Apache-2.0；4 个月 1.17 万星、稳态霸榜。
   - 语言: TypeScript | 星标: 11,729 (今日+52)
 
-## Security Tools (3)
+## Security Tools (4)
+
+- **[antoniaci/blackbird](https://github.com/antoniaci/blackbird)** - OSINT 账号嗅探器 —— 按用户名/邮箱跨社交网络批量排查注册账号，与 sherlock 互为姊妹（多了邮箱维度），个人隐私自查实用工具；⚠️ 协议未标注、最后推送 2026-11-03 热度高于活跃度，仅限合法授权场景。
+  - 语言: Python | 星标: 10,860 (今日+67)
 
 - **[martin-olivier/airgorah](https://github.com/martin-olivier/airgorah)** - Rust 写的 WiFi 安全审计软件 —— GUI 化无线安全测试，面向 Kali/Linux，今日 +270 继 sherlock/ghidra 后安全工具再回榜；16 issues 极健康，crates.io 直装；⚠️ 仅限授权测试场景。
   - 语言: Rust | 星标: 5,864 (今日+270)
@@ -633,3 +648,4 @@
 - [2026-12-10.md](./daily/2026-12-10.md) - 今日精选
 - [2026-12-11.md](./daily/2026-12-11.md) - 今日精选
 - [2026-12-13.md](./daily/2026-12-13.md) - 今日精选
+- [2026-12-14.md](./daily/2026-12-14.md) - 今日精选
