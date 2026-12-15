@@ -1,6 +1,6 @@
 # GitHub 项目分类索引
 
-最后更新: 2026-12-14 (共 235 个项目)
+最后更新: 2026-12-15 (共 241 个项目)
 
 
 ## AI Speech & Local Tools (4)
@@ -13,7 +13,10 @@
   - 语言: Python | 星标: 40,257 (今日+150)
 - **[debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)** - 开源本地化 ElevenLabs 替代品 —— 语音克隆/设计/视频配音/听写/有声书，支持 646 种语言，AGPL-3.0。
   - 语言: Python | 星标: 83,354（2026-10-14 收录）
-## Ai Science & Resources (4)
+## Ai Science & Resources (5)
+
+- **[openai/openai-cookbook](https://github.com/openai/openai-cookbook)** - OpenAI API 官方示例与指南大全 —— Agent/RAG/微调/评测场景官方 notebook 教材库，新 API 特性第一现场；fork 率 17% 说明大量团队「抄作业改」，当 recipe 库用别当文档读，MIT。
+  - 语言: Jupyter Notebook | 星标: 78,122 (今日+61)
 
 - **[google-research/paper-orchestra](https://github.com/google-research/paper-orchestra)** - Google Research 的多 agent 论文写作框架 —— 调研→大纲→写作→图表→修订流水线式分工，端到端产出论文草稿，Apache-2.0；fork 率 15.7% 今日新收录最高（真在改的人多）。⚠️ 学术诚信自己把握：能起草 ≠ 能署名。
   - 语言: Python | 星标: 1,517 (今日+313)
@@ -84,7 +87,10 @@
 - **[grafana/loki](https://github.com/grafana/loki)** - Like Prometheus, but for logs —— 只索引标签不索引正文的日志聚合，LogQL 查询，成本比全文索引低一个数量级，与 Grafana 零成本打通；⚠️ AGPL-3.0，做 SaaS 对外提供需评估开源义务。
   - 语言: Go | 星标: 29,525 (今日+29)
 
-## Content Creation (8)
+## Content Creation (9)
+
+- **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)** - HeyGen 开源 AI 视频编辑器 —— 写 HTML、渲染 MP4，Claude Code/Codex 直接创作与复刻视频，另有免费 Studio app；9 个月 10.4 万星、今日 +1,514 全场第一，仅 291 open issues + Apache-2.0 工程商用双友好；与 ffmpeg-skill（底层剪辑）、autoclip（存量加工）构成 AI 视频工具链三拼图。
+  - 语言: TypeScript | 星标: 104,180 (今日+1,514)
 
 - **[kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)** - 给 coding agent 的本地视频剪辑器 —— 42 个 FFmpeg 能力包成**机器可读契约** + MCP server，剪接/字幕/重构图/响度标准化/平台导出全本地执行，无云、无 API Key；接 Claude Code / Cursor / Codex；两个月 6.7K 星、今日 +367 全场增速第一，MIT。
   - 语言: Python | 星标: 6,724 (今日+367)
@@ -105,7 +111,10 @@
 **[zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)** - 一个链接，一键出片 —— 开源 AI 视频剪辑桌面工具，把播客/访谈/课程等长视频自动剪成短视频，生成字幕/封面/发布文案，一次产出适配抖音/小红书/TikTok/Reels/Shorts；MIT + 17.3% 高 fork 率（真在改着用）、带 MCP 可按 agent 调用；与 MoneyPrinterTurbo 互补（造内容 vs 榨存量）。
   - 语言: Python | 星标: 11,219 (今日+126)
 
-## Agent Skills (37)
+## Agent Skills (38)
+
+- **[openai/skills](https://github.com/openai/skills)** - OpenAI 官方 Codex Skills 目录 —— Anthropic/Google/OpenAI 三大官方 skills 本体到齐，跨厂商标准化竞赛进入下半场；但近两个月未推送、无协议无 topics，更像宣示存在感的占坑仓，盯格式对齐别盯星标。⚠️ 协议未标注。
+  - 语言: Python | 星标: 29,853 (今日+95)
 
 - **[forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills)** - Salesforce 官方 agent skills 合集 —— 为 Agentforce Vibes 优化的应用构建技能包，声明兼容所有 AI 工具，Apache-2.0；仅 1.3k 星但 fork 率 33.8% 全场最高，典型「内部/合作方拿去改」的厂商型仓库；价值不在热度，在你是否用这朵云，以及它是「企业级 skills 如何组织」的参考样本。
   - 语言: Python | 星标: 1,344 (今日+6)
@@ -373,7 +382,10 @@
   - 语言: JavaScript | 星标: 32,192 (今日+124)
 
 
-## Games (4)
+## Games (5)
+
+- **[horizon-rust/horizon](https://github.com/horizon-rust/horizon)** - Minecraft 26.3 的 Rust 重写版 —— 非 mod 非启动器，独立体素引擎完整重实现；两个半月 1.29 万星、fork 率 19.5% 今日全场最高档（真有人在写），1,900+ open issues 印证重写未完成；学 Rust 游戏工程化好教材。⚠️ 协议 NOASSERTION，留意 Mojang EULA 边界。
+  - 语言: Rust | 星标: 12,898 (今日+85)
 
 - **[PathOfBuildingCommunity/PathOfBuilding-PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2)** - 流放之路 2 构建模拟器社区版 —— 老牌 Path of Building 生态的 PoE2 分支，天赋树/DPS/装备离线精确计算；fork 率 41.5% 全批最高（玩家深度参与改公式），游戏工具生态天花板由社区深度决定的样本；⚠️ 协议 NOASSERTION。
   - 语言: Lua | 星标: 2,198 (今日+108)
@@ -544,7 +556,12 @@
 - **[NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra)** - Ghidra is a software reverse engineering (SRE) framework...
   - 语言: Java | 星标: 87,505 (今日+1,008)
 
-## System Tools (21)
+## System Tools (23)
+
+- **[Genymobile/scrcpy](https://github.com/Genymobile/scrcpy)** - Android 设备投屏与控制王者 —— USB/ADB 低延迟显示+控制+录制，无需 root；Genymotion 团队出品、8 年 15.8 万星常青树（今日 +174 仍在上榜），纯 C 单二进制 Apache-2.0，适合嵌进自动化管线的设备控制层。
+  - 语言: C | 星标: 157,791 (今日+174)
+- **[qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent)** - 老牌开源 BitTorrent 客户端 —— 14 年 4.3 万星、无广告无捆绑的 uTorrent 替代品事实标准，C++/Qt 跨平台 + WebUI；今日回榜多为教程/怀旧内容带量。⚠️ NOASSERTION（GPL 系自定义），BT 使用遵守地区合规。
+  - 语言: C++ | 星标: 42,599 (今日+45)
 
 - **[twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)** - 跨平台成人内容聚合客户端 —— 图集/视频/音声/小说/游戏资源聚合搜索、排行榜、订阅追更、离线下载与隐私保护；今日 +1,618 全场增速第一、两个月近万星仅 32 open issues；⚠️ 纯现象观察收录不作使用推荐，内容合规风险自担，AGPL-3.0。
   - 语言: TypeScript | 星标: 9,870 (今日+1,618)
@@ -649,3 +666,4 @@
 - [2026-12-11.md](./daily/2026-12-11.md) - 今日精选
 - [2026-12-13.md](./daily/2026-12-13.md) - 今日精选
 - [2026-12-14.md](./daily/2026-12-14.md) - 今日精选
+- [2026-12-15.md](./daily/2026-12-15.md) - 今日精选
