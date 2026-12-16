@@ -1,6 +1,6 @@
 # GitHub 项目分类索引
 
-最后更新: 2026-12-15 (共 241 个项目)
+最后更新: 2026-12-16 (共 243 个项目)
 
 
 ## AI Speech & Local Tools (4)
@@ -111,10 +111,13 @@
 **[zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)** - 一个链接，一键出片 —— 开源 AI 视频剪辑桌面工具，把播客/访谈/课程等长视频自动剪成短视频，生成字幕/封面/发布文案，一次产出适配抖音/小红书/TikTok/Reels/Shorts；MIT + 17.3% 高 fork 率（真在改着用）、带 MCP 可按 agent 调用；与 MoneyPrinterTurbo 互补（造内容 vs 榨存量）。
   - 语言: Python | 星标: 11,219 (今日+126)
 
-## Agent Skills (38)
+## Agent Skills (39)
 
 - **[openai/skills](https://github.com/openai/skills)** - OpenAI 官方 Codex Skills 目录 —— Anthropic/Google/OpenAI 三大官方 skills 本体到齐，跨厂商标准化竞赛进入下半场；但近两个月未推送、无协议无 topics，更像宣示存在感的占坑仓，盯格式对齐别盯星标。⚠️ 协议未标注。
   - 语言: Python | 星标: 29,853 (今日+95)
+
+- **[openai/plugins](https://github.com/openai/plugins)** - OpenAI 官方 Plugins 仓库 —— 插件协议规范与示例的官方出口，与 openai/skills 组成 OpenAI 生态两张官方目录；9.2k 星 / 1.2k fork、72 issues 工程干净，做 Agent/插件生态绕不开的规范锚点；⚠️ 协议未标注，参考实现可以，直接搬代码需先看清条款。
+  - 语言: JavaScript | 星标: 9,205 (今日+106)
 
 - **[forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills)** - Salesforce 官方 agent skills 合集 —— 为 Agentforce Vibes 优化的应用构建技能包，声明兼容所有 AI 工具，Apache-2.0；仅 1.3k 星但 fork 率 33.8% 全场最高，典型「内部/合作方拿去改」的厂商型仓库；价值不在热度，在你是否用这朵云，以及它是「企业级 skills 如何组织」的参考样本。
   - 语言: Python | 星标: 1,344 (今日+6)
@@ -556,7 +559,10 @@
 - **[NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra)** - Ghidra is a software reverse engineering (SRE) framework...
   - 语言: Java | 星标: 87,505 (今日+1,008)
 
-## System Tools (23)
+## System Tools (24)
+
+- **[danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams)** - Rust + gpui 原生 Microsoft Teams 客户端 —— 不走 Electron/WebView，替掉官方臃肿客户端；建仓两个月 1.9k 星、今日 +621，MIT 可商用；196 open issues 热度高但成熟度尚早，与 flectar/mail 同属「原生客户端替代 Electron」路线。⚠️ 第三方客户端，留意微软接口变动。
+  - 语言: Rust | 星标: 1,870 (今日+621)
 
 - **[Genymobile/scrcpy](https://github.com/Genymobile/scrcpy)** - Android 设备投屏与控制王者 —— USB/ADB 低延迟显示+控制+录制，无需 root；Genymotion 团队出品、8 年 15.8 万星常青树（今日 +174 仍在上榜），纯 C 单二进制 Apache-2.0，适合嵌进自动化管线的设备控制层。
   - 语言: C | 星标: 157,791 (今日+174)
@@ -667,3 +673,4 @@
 - [2026-12-13.md](./daily/2026-12-13.md) - 今日精选
 - [2026-12-14.md](./daily/2026-12-14.md) - 今日精选
 - [2026-12-15.md](./daily/2026-12-15.md) - 今日精选
+- [2026-12-16.md](./daily/2026-12-16.md) - 今日精选
