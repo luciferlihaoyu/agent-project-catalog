@@ -1,6 +1,6 @@
 # GitHub 项目分类索引
 
-最后更新: 2026-12-16 (共 243 个项目)
+最后更新: 2026-12-17 (共 249 个项目)
 
 
 ## AI Speech & Local Tools (4)
@@ -28,7 +28,10 @@
 - **[kornia/kornia](https://github.com/kornia/kornia)** - 面向 Spatial AI 的几何计算机视觉库 —— 经典 CV 算法 tensor 化进 PyTorch，可微分可 GPU，机器人/AR 热潮带量，Apache-2.0。
   - 语言: Python | 星标: 11,786 (今日+101)
 
-## Backend Platform (17)
+## Backend Platform (18)
+
+- **[gofiber/fiber](https://github.com/gofiber/fiber)** - Express 风格的 Go Web 框架 —— 基于 Fasthttp，API 心智模型对 Node.js 转型者零成本；4 万星仅 25 open issues 是主流框架里最干净的维护状态之一，MIT 拿来即用；与 fastapi（Python 侧）并列后端轻 API 默认快捷选项。
+  - 语言: Go | 星标: 40,684 (今日+33)
 
 - **[abhinavxd/libredesk](https://github.com/abhinavxd/libredesk)** - 单二进制自托管客服台 —— 轻量替代 Intercom/Zendesk/Chatwoot，对话与数据留在自己服务器，Go 单二进制部署运维成本极低，topics 已带 ai-agent/customer-support-automation，AGPL-3.0（⚠️ 对外托管前过法务）。
   - 语言: Go | 星标: 4,203 (今日+134)
@@ -217,7 +220,10 @@
 - **[Apollo-11](https://github.com/chrislgarry/Apollo-11)** - 阿波罗11号引导计算机（AGC）的原始源代码，登月计划的蓝图。
   - 语言: Assembly | 星标: 74,257
 
-## Ai Agents (29)
+## Ai Agents (30)
+
+- **[shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)** - Claude Code 从 vibe coding 到 agentic engineering 的完整实践手册 —— 上下文工程/CLAUDE.md 组织/子代理编排/hooks/MCP/CI/多代理工作流全覆盖；今日 +753 全场第一，7.1 万星仅 59 open issue，内容型仓库健康度天花板；与 anthropics/claude-code（工具本体）互补，MIT。
+  - 语言: HTML | 星标: 71,288 (今日+753)
 
 - **[MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI)** - 完全离线运行的私有 AI agent 框架 —— 面向强监管团队与「AI 只跑我自己电脑上」的人群，air-gapped 是显式卖点，MIT 商用友好；fork 率 18.5% 本批最高档（真被拿去改）；⚠️ 198 open issues 偏多，上生产先看 issue 分诊质量。
   - 语言: Python | 星标: 10,284 (今日+31)
@@ -317,7 +323,10 @@
 - **[withmarbleapp/os-taxonomy](https://github.com/withmarbleapp/os-taxonomy)** - Marble 出品的开源分类法，把分散的数据源、agent 输出、网页内容统一到一套可机读、可对齐的标签体系下。
   - 语言: JavaScript | 星标: 6,121 (今日+284)
 
-## Developer Tools (26)
+## Developer Tools (27)
+
+- **[Zaneris/passenger](https://github.com/Zaneris/passenger)** - 两个月写出的开源跨平台 C#/.NET IDE —— Avalonia 自研（非 VS Code 壳），Roslyn 编辑器 + 自带调试器/Hot Reload + CPU/内存 profiler + XAML 工具链，且内置 MCP server 供 coding agent 调用；「IDE 为 agent 而生」的新品类样本，MIT；⚠️ 161 issues 新项目磨合期。
+  - 语言: C# | 星标: 1,891 (今日+523)
 
 - **[zed-industries/gpui](https://github.com/zed-industries/gpui)** - Zed 编辑器的 GPU UI 框架独立开源 —— immediate + retained 混合渲染，不走 WebView 直接 GPU 绘制，2022 年建仓起就在 Zed 内实战；首日进榜今日 +948 全场第一档，但 fork 率仅 3.2% 说明还在「看+学」阶段；Rust 桌面生态最有力的「抢 Electron 体验」候选（topics 已铺 mobile），⚠️ NOASSERTION + 267 issues，适合预研/内部工具而非直接压核心生产。
   - 语言: Rust | 星标: 4,535 (今日+948)
@@ -409,7 +418,10 @@
 - **[google-deepmind/mujoco](https://github.com/google-deepmind/mujoco)** - DeepMind 出品的多关节动力学通用物理仿真器 —— 机器人 RL 研究事实标准之一，具身智能浪潮核心仿真底座；Apache-2.0，最后推送即当日、维护极健康。
   - 语言: C++ | 星标: 16,418 (今日+41)
 
-## Learning (16)
+## Learning (17)
+
+- **[jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course)** - Agentic RAG 生产化课程 —— 直指 RAG 从 demo 到生产的鸿沟：agentic 检索/评估/可观测性；fork 率 21.6% 全库罕见档（拿到的人真在跑代码），MIT；⚠️ 2026-06 后停更，学方法论没问题，依赖版本自行对照。
+  - 语言: Python | 星标: 10,894 (今日+173)
 
 - **[XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook)** - 「AI 副业赚钱大集合」—— 中文 AI 副业项目/案例/工具选型汇编，带英文版；2 年 9.7 千星仅 18 open issues，维护者筛得严、噪声低；价值在选题与案例筛选而非代码，当目录用别当教程用，⚠️ 收益数字有幸存者偏差。
   - 语言: CSS | 星标: 9,697 (今日+232)
@@ -455,7 +467,10 @@
   - 星标: 54,263 (今日+1,780)
 
 
-## Ml Infra (20)
+## Ml Infra (21)
+
+- **[vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend)** - vLLM 官方组织下的华为昇腾硬件插件 —— 让 vLLM 推理栈原生跑在国产 NPU 上；fork 率 90.8% 全库罕见（几乎每个使用者都在改代码回馈），昇腾生态已是高强度协作开源社区；信创/混合算力部署绕不开，Apache-2.0；⚠️ 5,941 issues 硬件长尾，锁版本上生产。
+  - 语言: Python | 星标: 3,364 (今日+6)
 
 - **[AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)** - 本地推理的「合脚尺」—— 一条命令扫硬件，从几百个模型×providers 组合里直接告诉你哪些跑得动，占住本地 AI 链路（选型→下载→运行）最靠前的一格，与 Strata/colibri/llama.cpp 互补，Rust + MIT。
   - 语言: Rust | 星标: 40,188 (今日+202)
@@ -547,7 +562,10 @@
 - **[openai/codex-security](https://github.com/openai/codex-security)** - OpenAI 官方安全 CLI + TypeScript SDK —— 不止扫漏洞，还强调 validate（证明可利用）+ fix（直接给补丁）压误报，一行接进 CI 或用 SDK 批量扫，Apache-2.0；4 个月 1.17 万星、稳态霸榜。
   - 语言: TypeScript | 星标: 11,729 (今日+52)
 
-## Security Tools (4)
+## Security Tools (5)
+
+- **[aquasecurity/trivy](https://github.com/aquasecurity/trivy)** - 容器/K8s/云/IaC 全场景一体化安全扫描器 —— 漏洞/错误配置/密钥/SBOM 一条命令全扫，7 年 40K 星常青、fork 率 2.6% 是「必装基建」典型画像；Harbor 的镜像扫描后端就是它，CI/CD 安全合规成本最低入口，Apache-2.0。
+  - 语言: Go | 星标: 40,485 (今日+48)
 
 - **[antoniaci/blackbird](https://github.com/antoniaci/blackbird)** - OSINT 账号嗅探器 —— 按用户名/邮箱跨社交网络批量排查注册账号，与 sherlock 互为姊妹（多了邮箱维度），个人隐私自查实用工具；⚠️ 协议未标注、最后推送 2026-11-03 热度高于活跃度，仅限合法授权场景。
   - 语言: Python | 星标: 10,860 (今日+67)
@@ -674,3 +692,4 @@
 - [2026-12-14.md](./daily/2026-12-14.md) - 今日精选
 - [2026-12-15.md](./daily/2026-12-15.md) - 今日精选
 - [2026-12-16.md](./daily/2026-12-16.md) - 今日精选
+- [2026-12-17.md](./daily/2026-12-17.md) - 今日精选
