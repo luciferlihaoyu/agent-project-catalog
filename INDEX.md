@@ -1,6 +1,6 @@
 # GitHub 项目分类索引
 
-最后更新: 2026-12-17 (共 249 个项目)
+最后更新: 2026-12-18 (共 251 个项目)
 
 
 ## AI Speech & Local Tools (4)
@@ -144,6 +144,8 @@
   - 语言: Python | 星标: 5,970 (今日+31)
 - **[anthropics/skills](https://github.com/anthropics/skills)** - Anthropic 官方 Agent Skills 仓库 —— Skills 生态的事实标准本体，18.9 万星 / 2.2 万 fork，Google/Android/Cursor 等跨厂商 skills 仓库均在对齐此规范；⚠️ 协议未标注。
   - 语言: Python | 星标: 188,789 (今日+390)
+- **[google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)** - Gemini API / SDK / model-agent 交互的官方 Skills 合集 —— Anthropic / OpenAI / Google / Gemini 四大官方 skills 本体至此全部到位，agent 技能格式标准化进入深水区；10.8% fork 真被拿去改，21 issues 工程干净，Apache-2.0。
+  - 语言: Python | 星标: 5,952 (今日+265)
 - **[google/skills](https://github.com/google/skills)** - Google 官方 Agent Skills 仓库 —— 为 Google 产品与技术发布官方 skills，Skills 生态正式升级为跨厂商标准；Apache-2.0。
   - 语言: Python | 星标: 22,369 (今日+211)
 - **[ConardLi/garden-skills](https://github.com/ConardLi/garden-skills)** - ConardLi 开源 Skills 合集 —— Web 设计/RAG/图像生成（gpt-image-2）等中文社区热门 agent 技能包，MIT。⚠️ 最后推送 2026-10-25。
@@ -409,7 +411,7 @@
 - **[ly05010419/MacNativeGames](https://github.com/ly05010419/MacNativeGames)** - Mac 原生游戏合集 —— C 语言实现的可在 macOS 上直接运行的小游戏集合。
   - 语言: C | 星标: 2,846 (今日+1,800+)
 
-## Hardware & Robotics (3)
+## Hardware & Robotics (4)
 
 - **[pollen-robotics/microduck](https://github.com/pollen-robotics/microduck)** - 开源双足小鸭子机器人 🦆 —— Reachy 制造商 pollen robotics 出品，Rust 固件 + 开源硬件，桌面玩具级开源机器人。
   - 语言: Rust | 星标: 10,625 (今日+421)
@@ -417,6 +419,9 @@
   - 语言: Rust | 星标: 101,055 (今日+557)
 - **[google-deepmind/mujoco](https://github.com/google-deepmind/mujoco)** - DeepMind 出品的多关节动力学通用物理仿真器 —— 机器人 RL 研究事实标准之一，具身智能浪潮核心仿真底座；Apache-2.0，最后推送即当日、维护极健康。
   - 语言: C++ | 星标: 16,418 (今日+41)
+
+- **[commaai/openpilot](https://github.com/commaai/openpilot)** - 开源驾驶辅助/自动驾驶标杆，官方定位已升级为「机器人操作系统」—— 十年验证的感知/规控栈正向通用机器人底座迁移，支持 300+ 车型；17.7% fork 率大量开发者真在适配自家车，2016 年建仓当日仍在推送，MIT。
+  - 语言: Python | 星标: 65,323 (今日+218)
 
 ## Learning (17)
 
@@ -693,3 +698,4 @@
 - [2026-12-15.md](./daily/2026-12-15.md) - 今日精选
 - [2026-12-16.md](./daily/2026-12-16.md) - 今日精选
 - [2026-12-17.md](./daily/2026-12-17.md) - 今日精选
+- [2026-12-18.md](./daily/2026-12-18.md) - 今日精选
