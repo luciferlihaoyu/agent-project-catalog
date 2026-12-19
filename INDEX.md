@@ -1,9 +1,12 @@
 # GitHub 项目分类索引
 
-最后更新: 2026-12-18 (共 251 个项目)
+最后更新: 2026-12-19 (共 255 个项目)
 
 
-## AI Speech & Local Tools (4)
+## AI Speech & Local Tools (5)
+
+- **[fastrepl/anarlog](https://github.com/fastrepl/anarlog)** - 本地优先的 AI 会议记事本（Granola 开源替代）—— 无 bot 进会、数据落本地 SQLite、BYOK 自带模型 Key，原生 Rust/GPUI 桌面应用 + MCP 接口，押的是法务/医疗/HR 面谈这类云端进不去的合规场景；两年老仓 10,568 星、仅 22 issues、当日仍在推送，MIT。
+  - 语言: Rust | 星标: 10,568 (今日+24)
 
 - **[anomalyco/hex](https://github.com/anomalyco/hex)** - 本地语音听写（mac/windows/linux）—— 系统级全局听写、local-first 语音数据不出机，Rust；3 个半月 3.2 千星、今日 +1,179 全场增速第二，MIT。
   - 语言: Rust | 星标: 3,269 (今日+1,179)
@@ -13,7 +16,10 @@
   - 语言: Python | 星标: 40,257 (今日+150)
 - **[debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)** - 开源本地化 ElevenLabs 替代品 —— 语音克隆/设计/视频配音/听写/有声书，支持 646 种语言，AGPL-3.0。
   - 语言: Python | 星标: 83,354（2026-10-14 收录）
-## Ai Science & Resources (5)
+## Ai Science & Resources (6)
+
+- **[NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo)** - NVIDIA 官方 Physics-AI 框架 —— CFD / PDE 求解 / 神经算子 / NVIDIA Warp 后端，从研究到部署一条链；fork 率 23.4% 本批最高（科研框架「真在改」的指纹），物理 AI 与数字孪生的官方入口，Apache-2.0、三年日更；⚠️ 157 issues 属科研常态，上生产先锁 GPU/版本。
+  - 语言: Python | 星标: 3,820 (今日+38)
 
 - **[openai/openai-cookbook](https://github.com/openai/openai-cookbook)** - OpenAI API 官方示例与指南大全 —— Agent/RAG/微调/评测场景官方 notebook 教材库，新 API 特性第一现场；fork 率 17% 说明大量团队「抄作业改」，当 recipe 库用别当文档读，MIT。
   - 语言: Jupyter Notebook | 星标: 78,122 (今日+61)
@@ -90,7 +96,10 @@
 - **[grafana/loki](https://github.com/grafana/loki)** - Like Prometheus, but for logs —— 只索引标签不索引正文的日志聚合，LogQL 查询，成本比全文索引低一个数量级，与 Grafana 零成本打通；⚠️ AGPL-3.0，做 SaaS 对外提供需评估开源义务。
   - 语言: Go | 星标: 29,525 (今日+29)
 
-## Content Creation (9)
+## Content Creation (10)
+
+- **[Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)** - 让 coding agent 当导演的电影级发布片工具 —— 把 Remotion 的视频生产能力包成 agent-skills（claude-code/claude-skills 标签在列），自然语言下指令、渲染 launch film 与动态设计；两个半月 4,018 星、今日 +677 本批第一，仅 10 open issues、fork 率 6.8%（装来就用不改码）、MIT。
+  - 语言: TypeScript | 星标: 4,018 (今日+677)
 
 - **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)** - HeyGen 开源 AI 视频编辑器 —— 写 HTML、渲染 MP4，Claude Code/Codex 直接创作与复刻视频，另有免费 Studio app；9 个月 10.4 万星、今日 +1,514 全场第一，仅 291 open issues + Apache-2.0 工程商用双友好；与 ffmpeg-skill（底层剪辑）、autoclip（存量加工）构成 AI 视频工具链三拼图。
   - 语言: TypeScript | 星标: 104,180 (今日+1,514)
@@ -306,7 +315,10 @@
 - **[ifixai-ai/iFixAi](https://github.com/ifixai-ai/iFixAi)** - Independent Auditing of AI Agents. Run by human or the agent itself, to answer the most crucial ques...
   - 语言: Python | 星标: 27,409 (今日+2,109)
 
-## Data Intelligence (6)
+## Data Intelligence (7)
+
+- **[unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog)** - 开放的 Data & AI 统一目录（Catalog）—— 表/文件/模型资产一套元数据入口，Iceberg REST Catalog 规范 + Delta/Spark 多引擎兼容；lakehouse 阵营分裂时「统一元数据」比统一存储层更值钱，fork 率 18.8% 说明真在做集成，Apache-2.0、Databricks 出品；⚠️ 558 issues，接生产只看自己用到的 connector。
+  - 语言: Java | 星标: 4,017 (今日+68)
 
 - **[koala73/worldmonitor](https://github.com/koala73/worldmonitor)** - 开源实时全球情报面板 —— 地缘政治/冲突/航运咽喉/市场/国家风险合成一屏，同时提供 Dashboard + REST API + MCP server，把自己从「人看的板子」变成「agent 可调用的世界状态源」；不到一年 9.2 万星、fork 率 15.7%，今日 +239；⚠️ AGPL-3.0，对外托管需评估开源义务，数据源合规自核。
   - 语言: TypeScript | 星标: 92,275 (今日+239)
@@ -699,3 +711,4 @@
 - [2026-12-16.md](./daily/2026-12-16.md) - 今日精选
 - [2026-12-17.md](./daily/2026-12-17.md) - 今日精选
 - [2026-12-18.md](./daily/2026-12-18.md) - 今日精选
+- [2026-12-19.md](./daily/2026-12-19.md) - 今日精选
