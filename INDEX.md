@@ -1,6 +1,6 @@
 # GitHub 项目分类索引
 
-最后更新: 2026-12-19 (共 255 个项目)
+最后更新: 2026-12-20 (共 258 个项目)
 
 
 ## AI Speech & Local Tools (5)
@@ -16,7 +16,7 @@
   - 语言: Python | 星标: 40,257 (今日+150)
 - **[debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)** - 开源本地化 ElevenLabs 替代品 —— 语音克隆/设计/视频配音/听写/有声书，支持 646 种语言，AGPL-3.0。
   - 语言: Python | 星标: 83,354（2026-10-14 收录）
-## Ai Science & Resources (6)
+## Ai Science & Resources (7)
 
 - **[NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo)** - NVIDIA 官方 Physics-AI 框架 —— CFD / PDE 求解 / 神经算子 / NVIDIA Warp 后端，从研究到部署一条链；fork 率 23.4% 本批最高（科研框架「真在改」的指纹），物理 AI 与数字孪生的官方入口，Apache-2.0、三年日更；⚠️ 157 issues 属科研常态，上生产先锁 GPU/版本。
   - 语言: Python | 星标: 3,820 (今日+38)
@@ -34,7 +34,10 @@
 - **[kornia/kornia](https://github.com/kornia/kornia)** - 面向 Spatial AI 的几何计算机视觉库 —— 经典 CV 算法 tensor 化进 PyTorch，可微分可 GPU，机器人/AR 热潮带量，Apache-2.0。
   - 语言: Python | 星标: 11,786 (今日+101)
 
-## Backend Platform (18)
+- **[google/GNM](https://github.com/google/GNM)** - Google 开源的参数化人体模型生态（3DMM 路线）—— 从 GNM Head 起步，参数化人体/头部模型 + 配套感知栈，Apache-2.0 附官方文档站；9 个月 2,951 星、今日 +351 加速，42 issues 属早期健康量级，数字人/AR 试妆/虚拟主播/游戏捏脸的底层几何从此不必绑商业 SDK。
+  - 语言: Python | 星标: 2,951 (今日+351) | License: Apache-2.0
+
+## Backend Platform (19)
 
 - **[gofiber/fiber](https://github.com/gofiber/fiber)** - Express 风格的 Go Web 框架 —— 基于 Fasthttp，API 心智模型对 Node.js 转型者零成本；4 万星仅 25 open issues 是主流框架里最干净的维护状态之一，MIT 拿来即用；与 fastapi（Python 侧）并列后端轻 API 默认快捷选项。
   - 语言: Go | 星标: 40,684 (今日+33)
@@ -83,6 +86,9 @@
 **[toeverything/AFFiNE](https://github.com/toeverything/AFFiNE)** - Notion + Miro 的开源合体 —— 文档/白板/数据库三形态互通，CRDT 真多人协作、离线可编辑、隐私优先可自托管 + Electron 桌面端；四年项目进入成熟期，842 issues 属大型协作软件常态；⚠️ 协议 NOASSERTION，二次商业发行前看授权。
   - 语言: TypeScript | 星标: 75,167 (今日+182)
 
+- **[immich-app/immich](https://github.com/immich-app/immich)** - 自托管相册的事实标准（Google Photos 开源替代）—— 时间线 + 人脸/物体识别 + 相册共享 + 移动端自动备份，NestJS + Flutter，一条 compose 起在 NAS 上；四年 122,320 星、7,955 fork、648 issues、最后推送即当日，6.5% 低 fork 率＝成熟基础设施画像；⚠️ AGPL-3.0 对外托管先过法务。
+  - 语言: TypeScript | 星标: 122,320 (今日+165)
+
 ## Cloud Native (5)
 
 - **[helm/helm](https://github.com/helm/helm)** - The Kubernetes Package Manager —— K8s 包管理事实标准，Chart 版本化/参数化/可回滚；Argo CD、Flux、Rancher 全部以它为分发单元；fork 率 26% 是「必装基建」的典型特征，Apache-2.0。
@@ -123,7 +129,7 @@
 **[zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)** - 一个链接，一键出片 —— 开源 AI 视频剪辑桌面工具，把播客/访谈/课程等长视频自动剪成短视频，生成字幕/封面/发布文案，一次产出适配抖音/小红书/TikTok/Reels/Shorts；MIT + 17.3% 高 fork 率（真在改着用）、带 MCP 可按 agent 调用；与 MoneyPrinterTurbo 互补（造内容 vs 榨存量）。
   - 语言: Python | 星标: 11,219 (今日+126)
 
-## Agent Skills (39)
+## Agent Skills (40)
 
 - **[openai/skills](https://github.com/openai/skills)** - OpenAI 官方 Codex Skills 目录 —— Anthropic/Google/OpenAI 三大官方 skills 本体到齐，跨厂商标准化竞赛进入下半场；但近两个月未推送、无协议无 topics，更像宣示存在感的占坑仓，盯格式对齐别盯星标。⚠️ 协议未标注。
   - 语言: Python | 星标: 29,853 (今日+95)
@@ -215,7 +221,7 @@
   - 语言: JavaScript | 星标: 105,436 (今日+712)
 
 
-## Agent Workflow (8)
+## Agent Workflow (5)
 
 - **[langbot-app/LangBot](https://github.com/langbot-app/LangBot)** - 生产级多平台智能机器人开发平台 —— 把「哪个 IM + 哪个模型 + 哪个编排」做成可插拔矩阵，一套 agent 同时上 Discord/Slack/LINE/Telegram/微信（企微、公众号）/飞书/钉钉/QQ/Matrix；上游接 ChatGPT/DeepSeek/Dify/n8n/Coze/Claude/Gemini/Ollama/Kimi 甚至 openclaw、hermes agent；2022 年立项至今每日推送，Apache-2.0，74 open issues 对 2 万星极干净。
   - 语言: Python | 星标: 20,611 (今日+265)
@@ -231,7 +237,7 @@
 - **[Apollo-11](https://github.com/chrislgarry/Apollo-11)** - 阿波罗11号引导计算机（AGC）的原始源代码，登月计划的蓝图。
   - 语言: Assembly | 星标: 74,257
 
-## Ai Agents (30)
+## Ai Agents (35)
 
 - **[shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)** - Claude Code 从 vibe coding 到 agentic engineering 的完整实践手册 —— 上下文工程/CLAUDE.md 组织/子代理编排/hooks/MCP/CI/多代理工作流全覆盖；今日 +753 全场第一，7.1 万星仅 59 open issue，内容型仓库健康度天花板；与 anthropics/claude-code（工具本体）互补，MIT。
   - 语言: HTML | 星标: 71,288 (今日+753)
@@ -309,6 +315,11 @@
 
 **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** - agent 的互联网输入层 —— 搜索/抓取/结构化抽取 + 550+ 数据源压成一条 API，18 个月 20.4 万星今日仍 +825 全场体量第一；fork 率仅 5.2%（当服务用不当代码改）；⚠️ AGPL-3.0 做闭源 SaaS 前必须过法务。
   - 语言: TypeScript | 星标: 204,226 (今日+825)
+
+- **[HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core)** - 给 agent 之间共享知识的开放框架 —— 知识打成可移植可校验的 **Knowledge Image**、按 digest 钉住、本地经 MCP 挂载、可证明「这次回答用了哪份知识」；不建向量库、确定性检索，fork 率 58.3%（规范类「拿去改」画像）；⚠️ 460 星配 1,098 issues 属早期协议磨合期。
+  - 语言: JavaScript | 星标: 460 (今日+21)
+- **[HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)** - 港大 HKUDS 出品的个人交易 agent —— 多 agent + 回测 + MCP 接口，8 个半月 40,707 星、仅 26 open issues 工程卫生罕见，fork 率 16.1% 真被拿去改策略；与 TradingAgents 并列「AI 交易」两条路线，MIT；⚠️ LLM 分析 ≠ 投资建议。
+  - 语言: Python | 星标: 40,707 (今日+78)
 
 ## Ai Auditing (1)
 
@@ -435,7 +446,7 @@
 - **[commaai/openpilot](https://github.com/commaai/openpilot)** - 开源驾驶辅助/自动驾驶标杆，官方定位已升级为「机器人操作系统」—— 十年验证的感知/规控栈正向通用机器人底座迁移，支持 300+ 车型；17.7% fork 率大量开发者真在适配自家车，2016 年建仓当日仍在推送，MIT。
   - 语言: Python | 星标: 65,323 (今日+218)
 
-## Learning (17)
+## Learning (18)
 
 - **[jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course)** - Agentic RAG 生产化课程 —— 直指 RAG 从 demo 到生产的鸿沟：agentic 检索/评估/可观测性；fork 率 21.6% 全库罕见档（拿到的人真在跑代码），MIT；⚠️ 2026-06 后停更，学方法论没问题，依赖版本自行对照。
   - 语言: Python | 星标: 10,894 (今日+173)
@@ -484,7 +495,7 @@
   - 星标: 54,263 (今日+1,780)
 
 
-## Ml Infra (21)
+## Ml Infra (22)
 
 - **[vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend)** - vLLM 官方组织下的华为昇腾硬件插件 —— 让 vLLM 推理栈原生跑在国产 NPU 上；fork 率 90.8% 全库罕见（几乎每个使用者都在改代码回馈），昇腾生态已是高强度协作开源社区；信创/混合算力部署绕不开，Apache-2.0；⚠️ 5,941 issues 硬件长尾，锁版本上生产。
   - 语言: Python | 星标: 3,364 (今日+6)
@@ -537,6 +548,9 @@
 - **[magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)** - 把模型权重摊到 GPU/RAM/SSD 三级存储的开源推理引擎 —— 显存不够自动把冷层换到内存与磁盘，Apple Silicon / NVIDIA / AMD / Intel / 纯 CPU 全覆盖，普通 Mac 与 PC 也能跑中大模型；Rust 实现、6 个月 11.7k 星、当日仍在推送，Apache-2.0。⚠️ SSD 换页放大首 token 延迟，适合交互式低频推理而非高并发服务。
   - 语言: Rust | 星标: 11,767 (今日+1,026)
 
+- **[antirez/ds4](https://github.com/antirez/ds4)** - Redis 之父 antirez 手写的 DeepSeek 4 专用本地推理引擎 —— C 语言、Metal/CUDA/ROCm 三后端，只吃 DS4 Flash/PRO 不做通用框架，与 llama.cpp 的「通用 GGUF 基线」分工；7 个月 2.5 万星、9.8% 低 fork 率（装来跑不改码）、MIT；⚠️ 955 issues 不算干净，上生产锁版本。
+  - 语言: C | 星标: 24,860 (今日+77)
+
 
 ## Programming Languages (5)
 
@@ -552,7 +566,7 @@
 - **[rust-lang/rust](https://github.com/rust-lang/rust)** - Empowering everyone to build reliable and efficient software....
   - 语言: Rust | 星标: 120,031 (今日+207)
 
-## Security Ai (10)
+## Security Ai (11)
 
 - **[KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)** - AI 渗透测试员，专盯 Web 应用与 API —— 分析源码、定位攻击面、真跑 exploit「证明可利用」，定位是 CI/CD 里的 DevSecOps 闸门而非一次性扫描器；5.3 万星仅 28 open issues 工程收口罕见地干净；⚠️ AGPL-3.0、仅限合法授权测试。
   - 语言: TypeScript | 星标: 53,399 (今日+83)
@@ -579,6 +593,9 @@
 - **[openai/codex-security](https://github.com/openai/codex-security)** - OpenAI 官方安全 CLI + TypeScript SDK —— 不止扫漏洞，还强调 validate（证明可利用）+ fix（直接给补丁）压误报，一行接进 CI 或用 SDK 批量扫，Apache-2.0；4 个月 1.17 万星、稳态霸榜。
   - 语言: TypeScript | 星标: 11,729 (今日+52)
 
+- **[0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)** - 给 AI agent 的安全工具总线（MCP server）—— 把 150+ 传统安全工具包成机器可读契约，Claude/GPT/Copilot 自主跑渗透、漏洞发现、bug bounty；15,749 星、fork 率 20.7%、138 issues 工程收口不差，今日 +299 老树回榜；⚠️ 最后推送 2026-08-03 热度高于活跃度，**仅限合法授权测试**。
+  - 语言: Python | 星标: 15,749 (今日+299)
+
 ## Security Tools (5)
 
 - **[aquasecurity/trivy](https://github.com/aquasecurity/trivy)** - 容器/K8s/云/IaC 全场景一体化安全扫描器 —— 漏洞/错误配置/密钥/SBOM 一条命令全扫，7 年 40K 星常青、fork 率 2.6% 是「必装基建」典型画像；Harbor 的镜像扫描后端就是它，CI/CD 安全合规成本最低入口，Apache-2.0。
@@ -594,7 +611,7 @@
 - **[NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra)** - Ghidra is a software reverse engineering (SRE) framework...
   - 语言: Java | 星标: 87,505 (今日+1,008)
 
-## System Tools (24)
+## System Tools (26)
 
 - **[danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams)** - Rust + gpui 原生 Microsoft Teams 客户端 —— 不走 Electron/WebView，替掉官方臃肿客户端；建仓两个月 1.9k 星、今日 +621，MIT 可商用；196 open issues 热度高但成熟度尚早，与 flectar/mail 同属「原生客户端替代 Electron」路线。⚠️ 第三方客户端，留意微软接口变动。
   - 语言: Rust | 星标: 1,870 (今日+621)
@@ -656,6 +673,9 @@
 **[flectar/mail](https://github.com/flectar/mail)** - 从零为速度重写的跨平台邮件客户端 —— 原生性能、瞬间启动、闲置内存约 20MB，另含 CalDAV 日历与通讯录，目标是本地个人信息管理一体化；Rust、3 个月 3k 星、当日仍在推送、52 issues 早期卫生良好。⚠️ AGPL-3.0 分发/托管前过法务，IMAP/Exchange/CalDAV 协议完整性待实测。
   - 语言: Rust | 星标: 3,002 (今日+270)
 
+- **[seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack)** - 用苹果 Find My 网络自建 AirTag 的五年老经典 —— 借全球数亿台苹果设备做蓝牙嗅探中继，自写 nRF/micro:bit 固件 + macOS 端密钥轮换，不买 AirTag 不建网关；14,957 星、fork 率仅 5.0%，今日 +128 属 DIY 内容带量；⚠️ AGPL-3.0，依赖苹果未公开网络行为，仅限自有设备定位。
+  - 语言: Swift | 星标: 14,957 (今日+128)
+
 
 ## Dev 合规 (1)
 
@@ -712,3 +732,4 @@
 - [2026-12-17.md](./daily/2026-12-17.md) - 今日精选
 - [2026-12-18.md](./daily/2026-12-18.md) - 今日精选
 - [2026-12-19.md](./daily/2026-12-19.md) - 今日精选
+- [2026-12-20.md](./daily/2026-12-20.md) - 今日精选
