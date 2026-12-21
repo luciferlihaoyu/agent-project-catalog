@@ -1,6 +1,6 @@
 # GitHub 项目分类索引
 
-最后更新: 2026-12-20 (共 258 个项目)
+最后更新: 2026-12-21 (共 262 个项目)
 
 
 ## AI Speech & Local Tools (5)
@@ -16,7 +16,7 @@
   - 语言: Python | 星标: 40,257 (今日+150)
 - **[debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)** - 开源本地化 ElevenLabs 替代品 —— 语音克隆/设计/视频配音/听写/有声书，支持 646 种语言，AGPL-3.0。
   - 语言: Python | 星标: 83,354（2026-10-14 收录）
-## Ai Science & Resources (7)
+## Ai Science & Resources (8)
 
 - **[NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo)** - NVIDIA 官方 Physics-AI 框架 —— CFD / PDE 求解 / 神经算子 / NVIDIA Warp 后端，从研究到部署一条链；fork 率 23.4% 本批最高（科研框架「真在改」的指纹），物理 AI 与数字孪生的官方入口，Apache-2.0、三年日更；⚠️ 157 issues 属科研常态，上生产先锁 GPU/版本。
   - 语言: Python | 星标: 3,820 (今日+38)
@@ -36,6 +36,9 @@
 
 - **[google/GNM](https://github.com/google/GNM)** - Google 开源的参数化人体模型生态（3DMM 路线）—— 从 GNM Head 起步，参数化人体/头部模型 + 配套感知栈，Apache-2.0 附官方文档站；9 个月 2,951 星、今日 +351 加速，42 issues 属早期健康量级，数字人/AR 试妆/虚拟主播/游戏捏脸的底层几何从此不必绑商业 SDK。
   - 语言: Python | 星标: 2,951 (今日+351) | License: Apache-2.0
+
+- **[google-research/harness2](https://github.com/google-research/harness2)** - Recursive Agent Harnessing —— Google Research 把 harness 当递归优化对象：任务级 Propose–Probe–Compose（探行为差异合成新 harness，无需 ground-truth）+ harnessing 级持久 improvement harness 沉淀教训，模型权重不动；两个半月 30,912 星、10% fork、Apache-2.0 附 arXiv/官网/JobBench；⚠️ 最后推送 2026-11-02 论文型发布仓，适合预研底座别当生产依赖。
+  - 语言: Python | 星标: 30,912 (今日+352)
 
 ## Backend Platform (19)
 
@@ -237,7 +240,10 @@
 - **[Apollo-11](https://github.com/chrislgarry/Apollo-11)** - 阿波罗11号引导计算机（AGC）的原始源代码，登月计划的蓝图。
   - 语言: Assembly | 星标: 74,257
 
-## Ai Agents (35)
+## Ai Agents (36)
+
+- **[1jehuang/jcode](https://github.com/1jehuang/jcode)** - Rust 写的 coding agent harness —— 一个共享后台进程并行跑多个 agent，主打重多 agent 开发工作流下的性能/资源占用，模型与协议无关（topics 含 claude/llm/mcp）；一年 23,057 星、2,728 fork、MIT、YC S26、当日仍在推送；⚠️ 1,174 open issues 属爆量期遗留，上手先看 issue 分诊。
+  - 语言: Rust | 星标: 23,057 (今日+180)
 
 - **[shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)** - Claude Code 从 vibe coding 到 agentic engineering 的完整实践手册 —— 上下文工程/CLAUDE.md 组织/子代理编排/hooks/MCP/CI/多代理工作流全覆盖；今日 +753 全场第一，7.1 万星仅 59 open issue，内容型仓库健康度天花板；与 anthropics/claude-code（工具本体）互补，MIT。
   - 语言: HTML | 星标: 71,288 (今日+753)
@@ -566,7 +572,10 @@
 - **[rust-lang/rust](https://github.com/rust-lang/rust)** - Empowering everyone to build reliable and efficient software....
   - 语言: Rust | 星标: 120,031 (今日+207)
 
-## Security Ai (11)
+## Security Ai (12)
+
+- **[openhackai/OpenHack](https://github.com/openhackai/OpenHack)** - 开源 Pentest Harness（本地 AI 安全扫描 + 授权 Web 渗透）—— 源码扫描给每个候选 finding 配对手 agent 质疑判证据、确认必附可运行 PoC；Web 目标在 Docker 沙箱从外向内真打并独立代理复现；数据全落本地、无需账号，5 月建仓 2,954 星（今日 +511 本批第一）、540 fork、56 issues、AGPL-3.0；⚠️ 仅限合法授权测试。
+  - 语言: TypeScript | 星标: 2,954 (今日+511)
 
 - **[KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)** - AI 渗透测试员，专盯 Web 应用与 API —— 分析源码、定位攻击面、真跑 exploit「证明可利用」，定位是 CI/CD 里的 DevSecOps 闸门而非一次性扫描器；5.3 万星仅 28 open issues 工程收口罕见地干净；⚠️ AGPL-3.0、仅限合法授权测试。
   - 语言: TypeScript | 星标: 53,399 (今日+83)
@@ -611,7 +620,7 @@
 - **[NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra)** - Ghidra is a software reverse engineering (SRE) framework...
   - 语言: Java | 星标: 87,505 (今日+1,008)
 
-## System Tools (26)
+## System Tools (27)
 
 - **[danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams)** - Rust + gpui 原生 Microsoft Teams 客户端 —— 不走 Electron/WebView，替掉官方臃肿客户端；建仓两个月 1.9k 星、今日 +621，MIT 可商用；196 open issues 热度高但成熟度尚早，与 flectar/mail 同属「原生客户端替代 Electron」路线。⚠️ 第三方客户端，留意微软接口变动。
   - 语言: Rust | 星标: 1,870 (今日+621)
@@ -677,6 +686,9 @@
   - 语言: Swift | 星标: 14,957 (今日+128)
 
 
+- **[ZigZagBoi1/V14.00-v14.23-Research](https://github.com/ZigZagBoi1/V14.00-v14.23-Research)** - PS5 14.00–14.23 固件越狱研究（Assembly）—— WebKit 用户态执行 + 内核 R/W + 证据分级（PROVEN/ANALYSIS/REPORTED/CLOSED），支持 Fat PS5，作者称 14.00 kernel R/W 已打通；两个月 935 星、仅 5 issues；⚠️ 协议 NOASSERTION、随固件更新失效，仅限自有设备研究。
+  - 语言: Assembly | 星标: 935 (今日+42)
+
 ## Dev 合规 (1)
 
 - **[elastic/elasticsearch](https://github.com/elastic/elasticsearch)** - 分布式搜索/日志分析引擎 —— 全文检索 + 聚合 + kNN 向量检索一体，企业搜索十几年默认答案；⚠️ 协议 NOASSERTION（Elastic License 2.0 / SSPL，非 OSI 开源），托管对外服务需商业授权，纯开源需求看 OpenSearch 分叉。
@@ -733,3 +745,4 @@
 - [2026-12-18.md](./daily/2026-12-18.md) - 今日精选
 - [2026-12-19.md](./daily/2026-12-19.md) - 今日精选
 - [2026-12-20.md](./daily/2026-12-20.md) - 今日精选
+- [2026-12-21.md](./daily/2026-12-21.md) - 今日精选
