@@ -1,6 +1,6 @@
 # GitHub 项目分类索引
 
-最后更新: 2026-12-21 (共 262 个项目)
+最后更新: 2026-12-22 (共 266 个项目)
 
 
 ## AI Speech & Local Tools (5)
@@ -132,7 +132,10 @@
 **[zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)** - 一个链接，一键出片 —— 开源 AI 视频剪辑桌面工具，把播客/访谈/课程等长视频自动剪成短视频，生成字幕/封面/发布文案，一次产出适配抖音/小红书/TikTok/Reels/Shorts；MIT + 17.3% 高 fork 率（真在改着用）、带 MCP 可按 agent 调用；与 MoneyPrinterTurbo 互补（造内容 vs 榨存量）。
   - 语言: Python | 星标: 11,219 (今日+126)
 
-## Agent Skills (40)
+## Agent Skills (41)
+
+- **[MengTo/Skills](https://github.com/MengTo/Skills)** - 设计师向 Agent Skills 大合集 —— DesignCode 的 Meng To 出品，给用 Codex/Claude/Cursor 做 UI、动效、搭游戏的设计师与 builder 用的技能包；10 个月 1.24 万星、仅 24 issues 维护收口积极、10.9% fork 率；⚠️ 无 topics、HTML 为主偏教程气质结构松散，当技能原料田抄可以、当规范参考需自己整理。
+  - 语言: HTML | 星标: 12,448 (今日+505)
 
 - **[openai/skills](https://github.com/openai/skills)** - OpenAI 官方 Codex Skills 目录 —— Anthropic/Google/OpenAI 三大官方 skills 本体到齐，跨厂商标准化竞赛进入下半场；但近两个月未推送、无协议无 topics，更像宣示存在感的占坑仓，盯格式对齐别盯星标。⚠️ 协议未标注。
   - 语言: Python | 星标: 29,853 (今日+95)
@@ -440,7 +443,10 @@
 - **[ly05010419/MacNativeGames](https://github.com/ly05010419/MacNativeGames)** - Mac 原生游戏合集 —— C 语言实现的可在 macOS 上直接运行的小游戏集合。
   - 语言: C | 星标: 2,846 (今日+1,800+)
 
-## Hardware & Robotics (4)
+## Hardware & Robotics (5)
+
+- **[HuskerMinion/techo5](https://github.com/HuskerMinion/techo5)** - Echo Show 5 一代/二代的开放固件 —— Alpine Linux 替掉 Android、干掉 Alexa，变成本地 Home Assistant 语音卫星：触摸屏 + 端侧唤醒词 + SSH + A/B OTA；3 个月 1,722 星（今日 +159）、48 issues 工程收口不差、MIT，与 microduck/RuView 同属「固件夺回控制权」线；⚠️ 刷机有变砖风险，先对机型代数与固件版本。
+  - 语言: Go | 星标: 1,722 (今日+159)
 
 - **[pollen-robotics/microduck](https://github.com/pollen-robotics/microduck)** - 开源双足小鸭子机器人 🦆 —— Reachy 制造商 pollen robotics 出品，Rust 固件 + 开源硬件，桌面玩具级开源机器人。
   - 语言: Rust | 星标: 10,625 (今日+421)
@@ -501,7 +507,10 @@
   - 星标: 54,263 (今日+1,780)
 
 
-## Ml Infra (22)
+## Ml Infra (23)
+
+- **[deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)** - DeepSeek 自研的高性能分布式文件系统 —— 专打 AI 训练/推理 IO 痛点：RDMA + 链式复制 + 纠删码，KVCache 直接落盘跨机复用；11,599 星（今日 +396）、10.9% fork 率是「当二进制跑」的健康画像、225 issues、MIT，与 DeepInfer/DeepGEMM 组成 DeepSeek AI infra 全家桶；⚠️ 要 RDMA 多机裸机调优，个人玩家别硬上。
+  - 语言: C++ | 星标: 11,599 (今日+396)
 
 - **[vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend)** - vLLM 官方组织下的华为昇腾硬件插件 —— 让 vLLM 推理栈原生跑在国产 NPU 上；fork 率 90.8% 全库罕见（几乎每个使用者都在改代码回馈），昇腾生态已是高强度协作开源社区；信创/混合算力部署绕不开，Apache-2.0；⚠️ 5,941 issues 硬件长尾，锁版本上生产。
   - 语言: Python | 星标: 3,364 (今日+6)
@@ -572,7 +581,10 @@
 - **[rust-lang/rust](https://github.com/rust-lang/rust)** - Empowering everyone to build reliable and efficient software....
   - 语言: Rust | 星标: 120,031 (今日+207)
 
-## Security Ai (12)
+## Security Ai (13)
+
+- **[NVIDIA/garak](https://github.com/NVIDIA/garak)** - NVIDIA 出品的 LLM 漏洞扫描器 —— 把 prompt 注入/越狱/数据泄露/毒性/幻觉做成可自动跑的探针集 + 打分器，2023 年建仓的「老基建」今天 +678 回榜，正走向像 trivy 一样默认装进 CI；15.3% fork 率说明社区真在加 probe、但 726 issues 合并偏慢，Apache-2.0；与 SkillSpector/Decepticon/OpenHack 拼出「探针库 + harness + 带证据 PoC」完整三段；⚠️ 仅限合法授权测试，打分≠审计结论。
+  - 语言: Python | 星标: 11,891 (今日+678)
 
 - **[openhackai/OpenHack](https://github.com/openhackai/OpenHack)** - 开源 Pentest Harness（本地 AI 安全扫描 + 授权 Web 渗透）—— 源码扫描给每个候选 finding 配对手 agent 质疑判证据、确认必附可运行 PoC；Web 目标在 Docker 沙箱从外向内真打并独立代理复现；数据全落本地、无需账号，5 月建仓 2,954 星（今日 +511 本批第一）、540 fork、56 issues、AGPL-3.0；⚠️ 仅限合法授权测试。
   - 语言: TypeScript | 星标: 2,954 (今日+511)
@@ -746,3 +758,4 @@
 - [2026-12-19.md](./daily/2026-12-19.md) - 今日精选
 - [2026-12-20.md](./daily/2026-12-20.md) - 今日精选
 - [2026-12-21.md](./daily/2026-12-21.md) - 今日精选
+- [2026-12-22.md](./daily/2026-12-22.md) - 今日精选
