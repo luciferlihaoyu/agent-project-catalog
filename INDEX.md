@@ -1,6 +1,6 @@
 # GitHub 项目分类索引
 
-最后更新: 2026-12-22 (共 266 个项目)
+最后更新: 2026-12-23 (共 274 个项目)
 
 
 ## AI Speech & Local Tools (5)
@@ -105,7 +105,11 @@
 - **[grafana/loki](https://github.com/grafana/loki)** - Like Prometheus, but for logs —— 只索引标签不索引正文的日志聚合，LogQL 查询，成本比全文索引低一个数量级，与 Grafana 零成本打通；⚠️ AGPL-3.0，做 SaaS 对外提供需评估开源义务。
   - 语言: Go | 星标: 29,525 (今日+29)
 
-## Content Creation (10)
+## Content Creation (11)
+
+- **[hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam)** - 实时换脸 + 单图一键视频深伪 —— 一张照片驱动摄像头/视频换脸，三年 10 万星、今日 +417、仅 54 issues 说明需求强度不需要解释；对人脸对齐/轻量生成模型研究者有代码价值，AGPL-3.0（对外服务需开源衍生）。⚠️ **风险条目**：身份冒用/诈骗/伪造证据都在这条线上，别用于任何未经对方明确同意的场景。
+  - 语言: Python | 星标: 100,658 (今日+417)
+
 
 - **[Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)** - 让 coding agent 当导演的电影级发布片工具 —— 把 Remotion 的视频生产能力包成 agent-skills（claude-code/claude-skills 标签在列），自然语言下指令、渲染 launch film 与动态设计；两个半月 4,018 星、今日 +677 本批第一，仅 10 open issues、fork 率 6.8%（装来就用不改码）、MIT。
   - 语言: TypeScript | 星标: 4,018 (今日+677)
@@ -132,7 +136,13 @@
 **[zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)** - 一个链接，一键出片 —— 开源 AI 视频剪辑桌面工具，把播客/访谈/课程等长视频自动剪成短视频，生成字幕/封面/发布文案，一次产出适配抖音/小红书/TikTok/Reels/Shorts；MIT + 17.3% 高 fork 率（真在改着用）、带 MCP 可按 agent 调用；与 MoneyPrinterTurbo 互补（造内容 vs 榨存量）。
   - 语言: Python | 星标: 11,219 (今日+126)
 
-## Agent Skills (41)
+## Agent Skills (43)
+
+- **[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** - 把专业 UI/UX 判断压成一个跨平台 AI skill（Claude Code/Codex/Cursor/Copilot/Antigravity）—— 16.7 万星、今日 +432、MIT，产品化路线（官网+多平台+CLI）对打 MengTo/Skills 的个人品牌路线；设计类 skill 市场大于工程类，因为代码有编译器验收、审美没有。⚠️ 十万星量级收藏党极多，效果取决于你给的约束有多具体。
+  - 语言: Python | 星标: 167,333 (今日+432)
+- **[Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev)** - UI 动效 agent —— 43+ 个手工打磨过渡动画 + 一个适配现有工作流的 skill，让 agent 产出的动效不再生硬淡入淡出；8 个月 7.5k 星、仅 22 issues、4.8% fork 率（装来就用）。设计技能正按「静态审美/动态过渡」继续切分。⚠️ 协议 NOASSERTION 商用前确认，HTML 为主需自包框架层。
+  - 语言: HTML | 星标: 7,456 (今日+127)
+
 
 - **[MengTo/Skills](https://github.com/MengTo/Skills)** - 设计师向 Agent Skills 大合集 —— DesignCode 的 Meng To 出品，给用 Codex/Claude/Cursor 做 UI、动效、搭游戏的设计师与 builder 用的技能包；10 个月 1.24 万星、仅 24 issues 维护收口积极、10.9% fork 率；⚠️ 无 topics、HTML 为主偏教程气质结构松散，当技能原料田抄可以、当规范参考需自己整理。
   - 语言: HTML | 星标: 12,448 (今日+505)
@@ -243,7 +253,13 @@
 - **[Apollo-11](https://github.com/chrislgarry/Apollo-11)** - 阿波罗11号引导计算机（AGC）的原始源代码，登月计划的蓝图。
   - 语言: Assembly | 星标: 74,257
 
-## Ai Agents (36)
+## Ai Agents (38)
+
+- **[NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)** - NVIDIA 开源的 Computer-Use Agent + CLI —— 桌面/浏览器/终端三类工作流一个 agent 循环通吃，明确设计跑在**隔离目标机**上；5 个月 8.7k 星、今日 +2,518 全场第一、Apache-2.0 附官方文档站，Computer Use 赛道第一个带厂商背书的开放底座。⚠️ 无 topics、57 issues 但日增两千必然被灌爆，VM 隔离方案两周后再看。
+  - 语言: Python | 星标: 8,762 (今日+2,518)
+- **[earendil-works/pi](https://github.com/earendil-works/pi)** - 极简 AI agent 工具箱 —— 统一 LLM API + agent loop + TUI + coding agent CLI 一仓齐全，16 个月 12.8 万星、MIT；plannotator / thinkrail 等都以「跨 pi 适配」为卖点，等于给 agent runtime 定了事实接口。⚠️ 无 topics，接入前确认 tool-calling 与 TUI 版本兼容。
+  - 语言: TypeScript | 星标: 128,533 (今日+321)
+
 
 - **[1jehuang/jcode](https://github.com/1jehuang/jcode)** - Rust 写的 coding agent harness —— 一个共享后台进程并行跑多个 agent，主打重多 agent 开发工作流下的性能/资源占用，模型与协议无关（topics 含 claude/llm/mcp）；一年 23,057 星、2,728 fork、MIT、YC S26、当日仍在推送；⚠️ 1,174 open issues 属爆量期遗留，上手先看 issue 分诊。
   - 语言: Rust | 星标: 23,057 (今日+180)
@@ -357,7 +373,15 @@
 - **[withmarbleapp/os-taxonomy](https://github.com/withmarbleapp/os-taxonomy)** - Marble 出品的开源分类法，把分散的数据源、agent 输出、网页内容统一到一套可机读、可对齐的标签体系下。
   - 语言: JavaScript | 星标: 6,121 (今日+284)
 
-## Developer Tools (27)
+## Developer Tools (30)
+
+- **[kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)** - 把任意网站反向工程成带类型的 API 客户端 —— 抓包→字段模型→生成 SDK 全自动，直接当 Claude Code/Codex/Cursor/OpenCode 的 skill 用；7.8k 星仅 **6 open issues**、正好一年建仓当日仍在推送、MIT，这一批里最干净。⚠️ 只对有权访问的站点用，反爬与 ToS 风险自负，类型可能漏字段需抽样校验。
+  - 语言: Python | 星标: 7,833 (今日+324)
+- **[twbs/bootstrap](https://github.com/twbs/bootstrap)** - 老牌响应式前端框架 —— 14 年 17.5 万星，fork 率 44.8% 全网最高档（前端模板工业的母版：主题/后台从它 fork 起步）；仍是「给 agent 产出可维护 HTML」时最稳的类名契约与最省决策成本的后台 UI 底座。今日 +22 属长尾复现，不当技术信号读。⚠️ 337 issues 属老仓常态，Sass 链与 v6 计划需跟进。
+  - 语言: JavaScript | 星标: 175,394 (今日+22)
+- **[vitejs/vite](https://github.com/vitejs/vite)** - 下一代前端构建工具 —— 原生 ESM 极速 dev server + HMR，新框架模板默认第一选项，6 年 8.4 万星、MIT、11% fork 率（当依赖用不改源）。⚠️ 908 open issues 在基础设施仓里偏高：rolldown/rspack 等 Rust 构建链在挤压，技术债与 v8 迁移节奏要盯。
+  - 语言: TypeScript | 星标: 84,782 (今日+42)
+
 
 - **[Zaneris/passenger](https://github.com/Zaneris/passenger)** - 两个月写出的开源跨平台 C#/.NET IDE —— Avalonia 自研（非 VS Code 壳），Roslyn 编辑器 + 自带调试器/Hot Reload + CPU/内存 profiler + XAML 工具链，且内置 MCP server 供 coding agent 调用；「IDE 为 agent 而生」的新品类样本，MIT；⚠️ 161 issues 新项目磨合期。
   - 语言: C# | 星标: 1,891 (今日+523)
@@ -759,3 +783,4 @@
 - [2026-12-20.md](./daily/2026-12-20.md) - 今日精选
 - [2026-12-21.md](./daily/2026-12-21.md) - 今日精选
 - [2026-12-22.md](./daily/2026-12-22.md) - 今日精选
+- [2026-12-23.md](./daily/2026-12-23.md) - 今日精选
