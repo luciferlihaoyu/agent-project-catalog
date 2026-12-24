@@ -1,6 +1,6 @@
 # GitHub 项目分类索引
 
-最后更新: 2026-12-23 (共 274 个项目)
+最后更新: 2026-12-24 (共 284 个项目)
 
 
 ## AI Speech & Local Tools (5)
@@ -40,7 +40,15 @@
 - **[google-research/harness2](https://github.com/google-research/harness2)** - Recursive Agent Harnessing —— Google Research 把 harness 当递归优化对象：任务级 Propose–Probe–Compose（探行为差异合成新 harness，无需 ground-truth）+ harnessing 级持久 improvement harness 沉淀教训，模型权重不动；两个半月 30,912 星、10% fork、Apache-2.0 附 arXiv/官网/JobBench；⚠️ 最后推送 2026-11-02 论文型发布仓，适合预研底座别当生产依赖。
   - 语言: Python | 星标: 30,912 (今日+352)
 
-## Backend Platform (19)
+## Backend Platform (21)
+
+- **[apache/kafka](https://github.com/apache/kafka)** - 分布式事件流的事实标准 —— 15 年建仓当日仍在推送，日志总线 / CDC / Kafka Streams+Connect 一条链；34,446 星、fork 率 45.8% 全榜最高档（发行打包与企业私有化修改，不是参与度）；KRaft 去 ZooKeeper 已完成，新版重点在弹性扩缩与分层存储；Apache-2.0，⚠️ 重运维组件，小团队别为了 Kafka 而 Kafka。
+  - 语言: Java | 星标: 34,446 (今日+17)
+
+- **[keycloak/keycloak](https://github.com/keycloak/keycloak)** - 开源 IAM 默认答案 —— OIDC/SAML/用户联邦/细粒度授权一站全套，Red Hat 背书、13 年日更；agent 代表用户调 API 时「谁授权、授到哪、能否撤销」的现成承载（realm/client role + token exchange + Authorization Services）；38,577 星、fork 率 24.4%（自部署改主题 SPI 画像）、⚠️ 3,839 issues 偏大，上生产锁版本；Apache-2.0。
+  - 语言: Java | 星标: 38,577 (今日+23)
+
+
 
 - **[gofiber/fiber](https://github.com/gofiber/fiber)** - Express 风格的 Go Web 框架 —— 基于 Fasthttp，API 心智模型对 Node.js 转型者零成本；4 万星仅 25 open issues 是主流框架里最干净的维护状态之一，MIT 拿来即用；与 fastapi（Python 侧）并列后端轻 API 默认快捷选项。
   - 语言: Go | 星标: 40,684 (今日+33)
@@ -105,7 +113,12 @@
 - **[grafana/loki](https://github.com/grafana/loki)** - Like Prometheus, but for logs —— 只索引标签不索引正文的日志聚合，LogQL 查询，成本比全文索引低一个数量级，与 Grafana 零成本打通；⚠️ AGPL-3.0，做 SaaS 对外提供需评估开源义务。
   - 语言: Go | 星标: 29,525 (今日+29)
 
-## Content Creation (11)
+## Content Creation (12)
+
+- **[gohugoio/hugo](https://github.com/gohugoio/hugo)** - Go 写的静态站点生成器 ——「世界最快建站框架」，数万页文档站也能秒级构建，Go 单二进制进 CI 无依赖地狱；90,862 星、fork 率 9.3%（低 fork＝当依赖用）、255 issues、Apache-2.0；⚠️ Go template 学习曲线 + 内容目录无类型约束是已知代价。
+  - 语言: Go | 星标: 90,862 (今日+14)
+
+
 
 - **[hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam)** - 实时换脸 + 单图一键视频深伪 —— 一张照片驱动摄像头/视频换脸，三年 10 万星、今日 +417、仅 54 issues 说明需求强度不需要解释；对人脸对齐/轻量生成模型研究者有代码价值，AGPL-3.0（对外服务需开源衍生）。⚠️ **风险条目**：身份冒用/诈骗/伪造证据都在这条线上，别用于任何未经对方明确同意的场景。
   - 语言: Python | 星标: 100,658 (今日+417)
@@ -351,7 +364,12 @@
 - **[ifixai-ai/iFixAi](https://github.com/ifixai-ai/iFixAi)** - Independent Auditing of AI Agents. Run by human or the agent itself, to answer the most crucial ques...
   - 语言: Python | 星标: 27,409 (今日+2,109)
 
-## Data Intelligence (7)
+## Data Intelligence (8)
+
+- **[mongodb/mongo](https://github.com/mongodb/mongo)** - 文档型 NoSQL 开山之作 —— JSON-like 文档模型 + 聚合管道 + 索引，schema 随 LLM 输出变化的发育期数据极友好，Atlas Vector Search 让 RAG 不必再引向量库；28,777 星、20.4% fork、⚠️ 协议 NOASSERTION（SSPL 非 OSI 开源，对外托管需商业授权）、57 issues 多数问题在 Jira 别误读成低维护量。
+  - 语言: C++ | 星标: 28,777 (今日+7)
+
+
 
 - **[unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog)** - 开放的 Data & AI 统一目录（Catalog）—— 表/文件/模型资产一套元数据入口，Iceberg REST Catalog 规范 + Delta/Spark 多引擎兼容；lakehouse 阵营分裂时「统一元数据」比统一存储层更值钱，fork 率 18.8% 说明真在做集成，Apache-2.0、Databricks 出品；⚠️ 558 issues，接生产只看自己用到的 connector。
   - 语言: Java | 星标: 4,017 (今日+68)
@@ -373,7 +391,15 @@
 - **[withmarbleapp/os-taxonomy](https://github.com/withmarbleapp/os-taxonomy)** - Marble 出品的开源分类法，把分散的数据源、agent 输出、网页内容统一到一套可机读、可对齐的标签体系下。
   - 语言: JavaScript | 星标: 6,121 (今日+284)
 
-## Developer Tools (30)
+## Developer Tools (32)
+
+- **[pydantic/pydantic](https://github.com/pydantic/pydantic)** - 用类型注解做数据校验 —— FastAPI 的校验内核，也是 LLM 结构化输出 / tool-calling 的默认管道，schema 一写校验+报错+重试全自动；30,133 星、fork 率 11.3%（当依赖用不改源，健康画像）、662 issues、MIT；⚠️ v1→v2 迁移老教程仍在流通，别照抄。
+  - 语言: Python | 星标: 30,133 (今日+34)
+
+- **[eslint/eslint](https://github.com/eslint/eslint)** - JS/TS 静态检查默认地基 —— 27,774 星但只有 151 open issues，全榜最干净维护画像之一；Flat Config 迁移已完成，agent 生成代码的「机器验收」入口（eslint --fix 是最便宜的自动修正）；MIT；⚠️ 与 Biome/Oxc 等 Rust 系 linter 的性能竞争在加速。
+  - 语言: JavaScript | 星标: 27,774 (今日+4)
+
+
 
 - **[kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)** - 把任意网站反向工程成带类型的 API 客户端 —— 抓包→字段模型→生成 SDK 全自动，直接当 Claude Code/Codex/Cursor/OpenCode 的 skill 用；7.8k 星仅 **6 open issues**、正好一年建仓当日仍在推送、MIT，这一批里最干净。⚠️ 只对有权访问的站点用，反爬与 ToS 风险自负，类型可能漏字段需抽样校验。
   - 语言: Python | 星标: 7,833 (今日+324)
@@ -531,7 +557,15 @@
   - 星标: 54,263 (今日+1,780)
 
 
-## Ml Infra (23)
+## Ml Infra (25)
+
+- **[mlflow/mlflow](https://github.com/mlflow/mlflow)** - 开源 AI 工程平台（实验追踪 / 模型注册 / 评测 / 线上监控）—— 8 年老仓、今日仍在推送，topics 已换成 agentops / ai-governance / llm-evaluation：agent 时代「可复现 + 可审计 + 可回滚」的记录层还得落回这一格；29,443 星、fork 率 23.1%（真被团队改着跑）、1,288 issues 属巨大维护面；Apache-2.0，自建先定 Postgres + artifact store 与清理策略。
+  - 语言: Python | 星标: 29,443 (今日+14)
+
+- **[dmlc/xgboost](https://github.com/dmlc/xgboost)** - 梯度提升树（GBDT）的工业标准实现 —— 单机到 Spark/Dask/Flink 都能跑，表格数据任务（风控/点击/排序）里深度学习还没赢的战场默认基线；29,159 星、fork 率 31.0%（研究界与厂商定制分叉多）、480 issues，Apache-2.0；与 LightGBM/CatBoost 选型按数据量压测。
+  - 语言: C++ | 星标: 29,159 (今日+5)
+
+
 
 - **[deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)** - DeepSeek 自研的高性能分布式文件系统 —— 专打 AI 训练/推理 IO 痛点：RDMA + 链式复制 + 纠删码，KVCache 直接落盘跨机复用；11,599 星（今日 +396）、10.9% fork 率是「当二进制跑」的健康画像、225 issues、MIT，与 DeepInfer/DeepGEMM 组成 DeepSeek AI infra 全家桶；⚠️ 要 RDMA 多机裸机调优，个人玩家别硬上。
   - 语言: C++ | 星标: 11,599 (今日+396)
@@ -591,7 +625,12 @@
   - 语言: C | 星标: 24,860 (今日+77)
 
 
-## Programming Languages (5)
+## Programming Languages (6)
+
+- **[golang/go](https://github.com/golang/go)** - Go 语言本体 —— 138,394 星、今日 +45 本批增速第一；云原生基础设施与 agent 侧 CLI/harness 的默认实现语言（单二进制无运行时依赖，正好匹配 skill 分发）；⚠️ 10,276 open issues 是提案排队常态，真该盯 release note 与 proposal（泛型/迭代器/错误处理）；BSD-3-Clause。
+  - 语言: Go | 星标: 138,394 (今日+45)
+
+
 
 - **[bitcoin/bitcoin](https://github.com/bitcoin/bitcoin)** - Bitcoin Core 参考实现（2010 年建仓）—— 协议地基，fork 率 43.4% 是「人人 fork 去跑节点」而非改代码；今日 +49 为怀旧/科普带量，无技术变更；读它的超大 C++ 项目 review/共识/发布范式比读代码更值。
   - 语言: C++ | 星标: 91,028 (今日+49)
@@ -656,7 +695,12 @@
 - **[NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra)** - Ghidra is a software reverse engineering (SRE) framework...
   - 语言: Java | 星标: 87,505 (今日+1,008)
 
-## System Tools (27)
+## System Tools (28)
+
+- **[electron/electron](https://github.com/electron/electron)** - 跨平台桌面运行时（Chromium + Node.js）—— VS Code / Slack / Figma 桌面版的地基，也是大量 agent 桌面客户端（Orkas、cindy、openbot）的底层；124,507 星、14.5% fork、840 issues、MIT；⚠️ Tauri / GPUI 等 Rust 系方案在体积与 GPU 渲染上挤压，升级主版本会连带破坏原生模块。
+  - 语言: C++ | 星标: 124,507 (今日+17)
+
+
 
 - **[danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams)** - Rust + gpui 原生 Microsoft Teams 客户端 —— 不走 Electron/WebView，替掉官方臃肿客户端；建仓两个月 1.9k 星、今日 +621，MIT 可商用；196 open issues 热度高但成熟度尚早，与 flectar/mail 同属「原生客户端替代 Electron」路线。⚠️ 第三方客户端，留意微软接口变动。
   - 语言: Rust | 星标: 1,870 (今日+621)
@@ -784,3 +828,4 @@
 - [2026-12-21.md](./daily/2026-12-21.md) - 今日精选
 - [2026-12-22.md](./daily/2026-12-22.md) - 今日精选
 - [2026-12-23.md](./daily/2026-12-23.md) - 今日精选
+- [2026-12-24.md](./daily/2026-12-24.md) - 今日精选
