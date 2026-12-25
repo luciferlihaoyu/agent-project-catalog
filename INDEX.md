@@ -1,6 +1,6 @@
 # GitHub 项目分类索引
 
-最后更新: 2026-12-24 (共 284 个项目)
+最后更新: 2026-12-25 (共 289 个项目)
 
 
 ## AI Speech & Local Tools (5)
@@ -149,7 +149,13 @@
 **[zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)** - 一个链接，一键出片 —— 开源 AI 视频剪辑桌面工具，把播客/访谈/课程等长视频自动剪成短视频，生成字幕/封面/发布文案，一次产出适配抖音/小红书/TikTok/Reels/Shorts；MIT + 17.3% 高 fork 率（真在改着用）、带 MCP 可按 agent 调用；与 MoneyPrinterTurbo 互补（造内容 vs 榨存量）。
   - 语言: Python | 星标: 11,219 (今日+126)
 
-## Agent Skills (43)
+## Agent Skills (45)
+
+- **[google-gemini/demolab](https://github.com/google-gemini/demolab)** - 构建并复现 Gemini 模型 demo 的 skills/prompts/脚本 —— 模型厂把「可复现 demo」当资产交付，两个月 9,390 星、今日 +560 本批增速第一，仅 7 open issues、fork 率 6.3%（装来就跑不改码），Apache-2.0；⚠️ 无 topics，内容随模型版本迭代会漂移，当样板抄结构别当稳定 API。
+  - 语言: JavaScript | 星标: 9,390 (今日+560)
+
+- **[f/prompts.chat](https://github.com/f/prompts.chat)** - 社区 prompt 分享库（原 Awesome ChatGPT Prompts）—— MDX 内容 + 官网 prompts.chat，可自托管、数据全私有，四年 18.1 万星 / 2.29 万 fork / 123 issues（大仓健康收口）；价值已从「清单」变成「组织自建私有 prompt 库」的现成壳，⚠️ 协议 NOASSERTION 商用前看条款。
+  - 语言: MDX | 星标: 181,117 (今日+127)
 
 - **[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** - 把专业 UI/UX 判断压成一个跨平台 AI skill（Claude Code/Codex/Cursor/Copilot/Antigravity）—— 16.7 万星、今日 +432、MIT，产品化路线（官网+多平台+CLI）对打 MengTo/Skills 的个人品牌路线；设计类 skill 市场大于工程类，因为代码有编译器验收、审美没有。⚠️ 十万星量级收藏党极多，效果取决于你给的约束有多具体。
   - 语言: Python | 星标: 167,333 (今日+432)
@@ -266,7 +272,13 @@
 - **[Apollo-11](https://github.com/chrislgarry/Apollo-11)** - 阿波罗11号引导计算机（AGC）的原始源代码，登月计划的蓝图。
   - 语言: Assembly | 星标: 74,257
 
-## Ai Agents (38)
+## Ai Agents (40)
+
+- **[anthropics/sandbox-runtime](https://github.com/anthropics/sandbox-runtime)** - Anthropic 出品的轻量沙箱 —— OS 层面强制文件系统与网络限制，**不需要容器**，专治「提示词太软、容器太重」的中间层空白；8,363 星、今日 +435、Apache-2.0、fork 率 9.0%；与 pydantic/monty（语言层）、NVIDIA/OpenShell（内核级强制策略）同日上榜，三条沙箱路线竞速；⚠️ 428 open issues 属早期集中灌反馈，落地先确认平台覆盖（seccomp / sandbox-exec）。
+  - 语言: TypeScript | 星标: 8,363 (今日+435)
+
+- **[pydantic/monty](https://github.com/pydantic/monty)** - Rust 写的安全 Python 沙箱，为 AI 生成代码而造 —— 受限 Python 子集运行时，无任意文件系统访问、无原生扩展、毫秒级启动，比容器/VM 更贴合 LLM 代码「短、无状态、单次执行」的形态；9,858 星、今日 +118、MIT、fork 率仅 5.9%；⚠️ 320 issues + 子集语义不完整（撞「不支持语法」而非「权限被拒绝」），接入前先用自家真实生成代码试覆盖率。
+  - 语言: Rust | 星标: 9,858 (今日+118)
 
 - **[NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)** - NVIDIA 开源的 Computer-Use Agent + CLI —— 桌面/浏览器/终端三类工作流一个 agent 循环通吃，明确设计跑在**隔离目标机**上；5 个月 8.7k 星、今日 +2,518 全场第一、Apache-2.0 附官方文档站，Computer Use 赛道第一个带厂商背书的开放底座。⚠️ 无 topics、57 issues 但日增两千必然被灌爆，VM 隔离方案两周后再看。
   - 语言: Python | 星标: 8,762 (今日+2,518)
@@ -493,7 +505,10 @@
 - **[ly05010419/MacNativeGames](https://github.com/ly05010419/MacNativeGames)** - Mac 原生游戏合集 —— C 语言实现的可在 macOS 上直接运行的小游戏集合。
   - 语言: C | 星标: 2,846 (今日+1,800+)
 
-## Hardware & Robotics (5)
+## Hardware & Robotics (6)
+
+- **[x119/OpenIHU](https://github.com/x119/OpenIHU)** - Take control of your Volvo —— 沃尔沃车联网控制的开放实现，把远程控制/状态查询从车厂 App 闭环里拿出来；228 星 / 52 fork（fork 率 22.8% 远超体量＝拿到手按自己车型改）、仅 9 issues、当日仍推送；⚠️ 协议未标注，涉及车辆控制安全边界与保修风险，仅在明确授权下研究。
+  - 语言: Python | 星标: 228 (今日+37)
 
 - **[HuskerMinion/techo5](https://github.com/HuskerMinion/techo5)** - Echo Show 5 一代/二代的开放固件 —— Alpine Linux 替掉 Android、干掉 Alexa，变成本地 Home Assistant 语音卫星：触摸屏 + 端侧唤醒词 + SSH + A/B OTA；3 个月 1,722 星（今日 +159）、48 issues 工程收口不差、MIT，与 microduck/RuView 同属「固件夺回控制权」线；⚠️ 刷机有变砖风险，先对机型代数与固件版本。
   - 语言: Go | 星标: 1,722 (今日+159)
@@ -829,3 +844,4 @@
 - [2026-12-22.md](./daily/2026-12-22.md) - 今日精选
 - [2026-12-23.md](./daily/2026-12-23.md) - 今日精选
 - [2026-12-24.md](./daily/2026-12-24.md) - 今日精选
+- [2026-12-25.md](./daily/2026-12-25.md) - 今日精选
