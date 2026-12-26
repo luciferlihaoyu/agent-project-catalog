@@ -1,6 +1,6 @@
 # GitHub 项目分类索引
 
-最后更新: 2026-12-25 (共 289 个项目)
+最后更新: 2026-12-26 (共 294 个项目)
 
 
 ## AI Speech & Local Tools (5)
@@ -149,7 +149,7 @@
 **[zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)** - 一个链接，一键出片 —— 开源 AI 视频剪辑桌面工具，把播客/访谈/课程等长视频自动剪成短视频，生成字幕/封面/发布文案，一次产出适配抖音/小红书/TikTok/Reels/Shorts；MIT + 17.3% 高 fork 率（真在改着用）、带 MCP 可按 agent 调用；与 MoneyPrinterTurbo 互补（造内容 vs 榨存量）。
   - 语言: Python | 星标: 11,219 (今日+126)
 
-## Agent Skills (45)
+## Agent Skills (46)
 
 - **[google-gemini/demolab](https://github.com/google-gemini/demolab)** - 构建并复现 Gemini 模型 demo 的 skills/prompts/脚本 —— 模型厂把「可复现 demo」当资产交付，两个月 9,390 星、今日 +560 本批增速第一，仅 7 open issues、fork 率 6.3%（装来就跑不改码），Apache-2.0；⚠️ 无 topics，内容随模型版本迭代会漂移，当样板抄结构别当稳定 API。
   - 语言: JavaScript | 星标: 9,390 (今日+560)
@@ -254,6 +254,8 @@
 
 **[tt-a1i/archify](https://github.com/tt-a1i/archify)** - 把想法/计划/代码库变成可交互架构图或一页纸答案的 Agent Skill —— 10 种图型 + Architecture Diagnosis + Story 视频 + PR walkthrough，通吃 Claude Code/Codex/Cursor；8 个月 10.5 万星、fork 率 6.9%（当依赖嵌进工程）、Apache-2.0。⚠️ 十万星量级混杂大量收藏党，结论当草稿用别直接进决策文档；与 graphify、icm-architect 构成三种「结构理解」范式。
   - 语言: JavaScript | 星标: 105,436 (今日+712)
+- **[0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)** - 把一句话需求变成 2D 游戏美术的 agent skills —— 角色/动作帧/地图，现在连整个能在浏览器里玩的游戏一起出；8 个月 7,409 星、今日 +142、仅 17 open issues（本批最健康）、9.8% fork 率说明真在改素材管线，跨 harness（claude-code/codex/gemini/grok/antigravity）分发，MIT；技能包按「产出物」切分的新一格；⚠️ 生成素材版权与训练数据来源需自证。
+  - 语言: Python | 星标: 7,409 (今日+142)
 
 
 ## Agent Workflow (5)
@@ -272,7 +274,7 @@
 - **[Apollo-11](https://github.com/chrislgarry/Apollo-11)** - 阿波罗11号引导计算机（AGC）的原始源代码，登月计划的蓝图。
   - 语言: Assembly | 星标: 74,257
 
-## Ai Agents (40)
+## Ai Agents (41)
 
 - **[anthropics/sandbox-runtime](https://github.com/anthropics/sandbox-runtime)** - Anthropic 出品的轻量沙箱 —— OS 层面强制文件系统与网络限制，**不需要容器**，专治「提示词太软、容器太重」的中间层空白；8,363 星、今日 +435、Apache-2.0、fork 率 9.0%；与 pydantic/monty（语言层）、NVIDIA/OpenShell（内核级强制策略）同日上榜，三条沙箱路线竞速；⚠️ 428 open issues 属早期集中灌反馈，落地先确认平台覆盖（seccomp / sandbox-exec）。
   - 语言: TypeScript | 星标: 8,363 (今日+435)
@@ -370,6 +372,8 @@
   - 语言: JavaScript | 星标: 460 (今日+21)
 - **[HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)** - 港大 HKUDS 出品的个人交易 agent —— 多 agent + 回测 + MCP 接口，8 个半月 40,707 星、仅 26 open issues 工程卫生罕见，fork 率 16.1% 真被拿去改策略；与 TradingAgents 并列「AI 交易」两条路线，MIT；⚠️ LLM 分析 ≠ 投资建议。
   - 语言: Python | 星标: 40,707 (今日+78)
+- **[ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)** - 把 DeepSeek Harness（Claude Code/Codex/Antigravity 等 agent）装进口袋 —— 手机本机运行 + 远程遥控电脑，dsh 生态的移动端壳；10 月底建仓两个月 77,642 星、今日 +2,375 本批增速第一、fork 率仅 4.2%；同作者同日 dsh-TUI 也在榜（一人吃下一个生态位）；⚠️ 2,149 open issues 属爆量期灌反馈，AGPL-3.0 对网络服务传染，托管/商业化前过法务。
+  - 语言: Dart | 星标: 77,642 (今日+2,375)
 
 ## Ai Auditing (1)
 
@@ -403,7 +407,7 @@
 - **[withmarbleapp/os-taxonomy](https://github.com/withmarbleapp/os-taxonomy)** - Marble 出品的开源分类法，把分散的数据源、agent 输出、网页内容统一到一套可机读、可对齐的标签体系下。
   - 语言: JavaScript | 星标: 6,121 (今日+284)
 
-## Developer Tools (32)
+## Developer Tools (33)
 
 - **[pydantic/pydantic](https://github.com/pydantic/pydantic)** - 用类型注解做数据校验 —— FastAPI 的校验内核，也是 LLM 结构化输出 / tool-calling 的默认管道，schema 一写校验+报错+重试全自动；30,133 星、fork 率 11.3%（当依赖用不改源，健康画像）、662 issues、MIT；⚠️ v1→v2 迁移老教程仍在流通，别照抄。
   - 语言: Python | 星标: 30,133 (今日+34)
@@ -488,6 +492,8 @@
 
 **[jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)** - 把任意网站变成 CLI —— 让 AI agent 复用你已登录的浏览器会话直接调命令，而不是在 DOM 里猜点击；参数化/可 diff/可缓存/可重试，比纯 browser-use 稳一个量级，Playwright 底座、Apache-2.0；8 个月 3.2 万星。⚠️ 362 open issues 说明站点适配是长尾体力活，冷门站点别指望开箱即用；与 agent-browser、chrome-devtools-mcp 构成「agent 上网」三条路。
   - 语言: JavaScript | 星标: 32,192 (今日+124)
+- **[ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI)** - DSH 官方首推的 TUI 插件 —— Ink + React 写的终端界面，高性能低占用 + 鼠标交互 + 像素鲸鱼吉祥物，npm 一条命令装；4 个月 9,663 星、今日 +83、115 issues、MIT；生态成熟的标志是「有官方首推位」而非「有仓库」；⚠️ 依赖 dsh 主版本节奏，harness 换接口需跟。
+  - 语言: TypeScript | 星标: 9,663 (今日+83)
 
 
 ## Games (5)
@@ -505,7 +511,7 @@
 - **[ly05010419/MacNativeGames](https://github.com/ly05010419/MacNativeGames)** - Mac 原生游戏合集 —— C 语言实现的可在 macOS 上直接运行的小游戏集合。
   - 语言: C | 星标: 2,846 (今日+1,800+)
 
-## Hardware & Robotics (6)
+## Hardware & Robotics (7)
 
 - **[x119/OpenIHU](https://github.com/x119/OpenIHU)** - Take control of your Volvo —— 沃尔沃车联网控制的开放实现，把远程控制/状态查询从车厂 App 闭环里拿出来；228 星 / 52 fork（fork 率 22.8% 远超体量＝拿到手按自己车型改）、仅 9 issues、当日仍推送；⚠️ 协议未标注，涉及车辆控制安全边界与保修风险，仅在明确授权下研究。
   - 语言: Python | 星标: 228 (今日+37)
@@ -522,6 +528,8 @@
 
 - **[commaai/openpilot](https://github.com/commaai/openpilot)** - 开源驾驶辅助/自动驾驶标杆，官方定位已升级为「机器人操作系统」—— 十年验证的感知/规控栈正向通用机器人底座迁移，支持 300+ 车型；17.7% fork 率大量开发者真在适配自家车，2016 年建仓当日仍在推送，MIT。
   - 语言: Python | 星标: 65,323 (今日+218)
+- **[Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist)** - 把 Amazon Echo（Dot 3/Dot 2/Echo 2）变成本地 Home Assistant 语音卫星 —— 保留原厂麦克风处理与唤醒词引擎，用一个 C 小 daemon 替掉 Alexa，对外说 ESPHome 或 Wyoming；蓝牙代理 + Music Assistant 多房间音乐、全本地无云；3 个月 3,761 星、今日 +281、137 issues、MIT，与 techo5 / localthings 同属「不换硬件、剥掉云」线；⚠️ 接管设备有账号与保固风险，先对机型代数。
+  - 语言: C | 星标: 3,761 (今日+281)
 
 ## Learning (18)
 
@@ -710,7 +718,7 @@
 - **[NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra)** - Ghidra is a software reverse engineering (SRE) framework...
   - 语言: Java | 星标: 87,505 (今日+1,008)
 
-## System Tools (28)
+## System Tools (29)
 
 - **[electron/electron](https://github.com/electron/electron)** - 跨平台桌面运行时（Chromium + Node.js）—— VS Code / Slack / Figma 桌面版的地基，也是大量 agent 桌面客户端（Orkas、cindy、openbot）的底层；124,507 星、14.5% fork、840 issues、MIT；⚠️ Tauri / GPUI 等 Rust 系方案在体积与 GPU 渲染上挤压，升级主版本会连带破坏原生模块。
   - 语言: C++ | 星标: 124,507 (今日+17)
@@ -783,6 +791,8 @@
 
 - **[ZigZagBoi1/V14.00-v14.23-Research](https://github.com/ZigZagBoi1/V14.00-v14.23-Research)** - PS5 14.00–14.23 固件越狱研究（Assembly）—— WebKit 用户态执行 + 内核 R/W + 证据分级（PROVEN/ANALYSIS/REPORTED/CLOSED），支持 Fat PS5，作者称 14.00 kernel R/W 已打通；两个月 935 星、仅 5 issues；⚠️ 协议 NOASSERTION、随固件更新失效，仅限自有设备研究。
   - 语言: Assembly | 星标: 935 (今日+42)
+- **[armanlife/arman-vpn-client](https://github.com/armanlife/arman-vpn-client)** - 非官方 Firefox VPN 客户端 —— Android/Windows/macOS/Linux 四端，自己的 Mozilla 账号登录，数据面走 MASQUE（HTTP/3）；2 个月 2,482 星、今日 +340 本批第二增速、仅 27 issues、GPL-3.0；想学 MASQUE 客户端实现这是少见的开源参照；⚠️ Unofficial，Mozilla 改接口随时断，当参考实现读别当生产依赖。
+  - 语言: Go | 星标: 2,482 (今日+340)
 
 ## Dev 合规 (1)
 
@@ -845,3 +855,4 @@
 - [2026-12-23.md](./daily/2026-12-23.md) - 今日精选
 - [2026-12-24.md](./daily/2026-12-24.md) - 今日精选
 - [2026-12-25.md](./daily/2026-12-25.md) - 今日精选
+- [2026-12-26.md](./daily/2026-12-26.md) - 今日精选
