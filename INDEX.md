@@ -1,6 +1,6 @@
 # GitHub 项目分类索引
 
-最后更新: 2026-12-26 (共 294 个项目)
+最后更新: 2026-12-27 (共 301 个项目)
 
 
 ## AI Speech & Local Tools (5)
@@ -16,7 +16,11 @@
   - 语言: Python | 星标: 40,257 (今日+150)
 - **[debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)** - 开源本地化 ElevenLabs 替代品 —— 语音克隆/设计/视频配音/听写/有声书，支持 646 种语言，AGPL-3.0。
   - 语言: Python | 星标: 83,354（2026-10-14 收录）
-## Ai Science & Resources (8)
+## Ai Science & Resources (9)
+
+- **[google/or-tools](https://github.com/google/or-tools)** - Google 的运筹优化工具箱 —— 线性/混合整数规划、约束规划（CP-SAT）、路径规划（VRP）与调度一站齐全，SCIP/HiGHS/CBC/GLOP 多后端，Python/C++/Java/C# 建模接口对 LLM 生成模型代码几乎零门槛；11 年老仓 15,315 星、今日 +207、fork 率 17.5% 真在改代码、137 issues、Apache-2.0；agent 做「带硬约束的决策」（排班/路径/预算/调度）时它是最稳的可行性裁判。⚠️ 求解时长与规模强相关，NP-hard 问题别让 LLM 凭感觉解。
+  - 语言: C++ | 星标: 15,315 (今日+207)
+
 
 - **[NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo)** - NVIDIA 官方 Physics-AI 框架 —— CFD / PDE 求解 / 神经算子 / NVIDIA Warp 后端，从研究到部署一条链；fork 率 23.4% 本批最高（科研框架「真在改」的指纹），物理 AI 与数字孪生的官方入口，Apache-2.0、三年日更；⚠️ 157 issues 属科研常态，上生产先锁 GPU/版本。
   - 语言: Python | 星标: 3,820 (今日+38)
@@ -113,7 +117,11 @@
 - **[grafana/loki](https://github.com/grafana/loki)** - Like Prometheus, but for logs —— 只索引标签不索引正文的日志聚合，LogQL 查询，成本比全文索引低一个数量级，与 Grafana 零成本打通；⚠️ AGPL-3.0，做 SaaS 对外提供需评估开源义务。
   - 语言: Go | 星标: 29,525 (今日+29)
 
-## Content Creation (12)
+## Content Creation (13)
+
+- **[RxinnotRstar/Rxinns-video-museum](https://github.com/RxinnotRstar/Rxinns-video-museum)** - 「收录某些奇怪的视频。」2021 年老仓纯内容收录，今日 +930 突然冲榜（本批第二）、6,321 星、20 issues、协议未标注、无代码可跑；属流量现象条目，仅作趋势观察别当技术信号读。⚠️ 视频版权与 bilibili 条款自核，不建议当素材源引用。
+  - 语言: JavaScript | 星标: 6,321 (今日+930)
+
 
 - **[gohugoio/hugo](https://github.com/gohugoio/hugo)** - Go 写的静态站点生成器 ——「世界最快建站框架」，数万页文档站也能秒级构建，Go 单二进制进 CI 无依赖地狱；90,862 星、fork 率 9.3%（低 fork＝当依赖用）、255 issues、Apache-2.0；⚠️ Go template 学习曲线 + 内容目录无类型约束是已知代价。
   - 语言: Go | 星标: 90,862 (今日+14)
@@ -149,7 +157,11 @@
 **[zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)** - 一个链接，一键出片 —— 开源 AI 视频剪辑桌面工具，把播客/访谈/课程等长视频自动剪成短视频，生成字幕/封面/发布文案，一次产出适配抖音/小红书/TikTok/Reels/Shorts；MIT + 17.3% 高 fork 率（真在改着用）、带 MCP 可按 agent 调用；与 MoneyPrinterTurbo 互补（造内容 vs 榨存量）。
   - 语言: Python | 星标: 11,219 (今日+126)
 
-## Agent Skills (46)
+## Agent Skills (47)
+
+- **[sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills)** - LinkedIn 内容运营的 Claude skills —— 12 个 Claude Code/Codex 技能：写帖、写评论、分析 feed、排发布节奏，终端里跑完；7,276 星、今日 +71、仅 14 open issues、MIT、跨双 harness 分发，与 agent-sprite-forge/ui-ux-pro-max 同构（技能包按「专业产出物」切细）。⚠️ 生成内容人工核、平台条款与自动化合规自核。
+  - 语言: Python | 星标: 7,276 (今日+71)
+
 
 - **[google-gemini/demolab](https://github.com/google-gemini/demolab)** - 构建并复现 Gemini 模型 demo 的 skills/prompts/脚本 —— 模型厂把「可复现 demo」当资产交付，两个月 9,390 星、今日 +560 本批增速第一，仅 7 open issues、fork 率 6.3%（装来就跑不改码），Apache-2.0；⚠️ 无 topics，内容随模型版本迭代会漂移，当样板抄结构别当稳定 API。
   - 语言: JavaScript | 星标: 9,390 (今日+560)
@@ -274,7 +286,14 @@
 - **[Apollo-11](https://github.com/chrislgarry/Apollo-11)** - 阿波罗11号引导计算机（AGC）的原始源代码，登月计划的蓝图。
   - 语言: Assembly | 星标: 74,257
 
-## Ai Agents (41)
+## Ai Agents (43)
+
+- **[anthropics/claude-code-action](https://github.com/anthropics/claude-code-action)** - Anthropic 官方 Claude Code GitHub Action —— 把 coding agent 塞进 CI/PR 流水线，issue/PR 触发即改代码、跑检查、回评论；1.1 万星、fork 率 22.0%（大批团队真把它嵌进自家 CI 改流程）、1,031 issues 属爆量期噪声、MIT，与 claude-code/sandbox-runtime 同属「模型厂往工作流层下沉」。
+  - 语言: TypeScript | 星标: 11,020 (今日+253)
+
+- **[agegr/pi-web](https://github.com/agegr/pi-web)** - pi coding agent 的 Web UI —— 给 earendil-works/pi（12.8 万星）配的浏览器前端；9,299 星、今日 +157、仅 8 open issues、MIT、9 个月建仓当日仍在推送，一个 runtime 长出第三方 UI 说明 pi 已被当事实接口用。⚠️ 跟着 pi 版本演进走，无 topics，接入前确认协议版本兼容。
+  - 语言: TypeScript | 星标: 9,299 (今日+157)
+
 
 - **[anthropics/sandbox-runtime](https://github.com/anthropics/sandbox-runtime)** - Anthropic 出品的轻量沙箱 —— OS 层面强制文件系统与网络限制，**不需要容器**，专治「提示词太软、容器太重」的中间层空白；8,363 星、今日 +435、Apache-2.0、fork 率 9.0%；与 pydantic/monty（语言层）、NVIDIA/OpenShell（内核级强制策略）同日上榜，三条沙箱路线竞速；⚠️ 428 open issues 属早期集中灌反馈，落地先确认平台覆盖（seccomp / sandbox-exec）。
   - 语言: TypeScript | 星标: 8,363 (今日+435)
@@ -380,7 +399,11 @@
 - **[ifixai-ai/iFixAi](https://github.com/ifixai-ai/iFixAi)** - Independent Auditing of AI Agents. Run by human or the agent itself, to answer the most crucial ques...
   - 语言: Python | 星标: 27,409 (今日+2,109)
 
-## Data Intelligence (8)
+## Data Intelligence (9)
+
+- **[opendatalab/MinerU](https://github.com/opendatalab/MinerU)** - 复杂文档（PDF/Office/扫描件）→ LLM 可直接消费的 markdown/JSON —— 版面分析+公式+表格+图片定位一条链，for Agentic workflows；86,318 星、今日 +71、仅 11 open issues、fork 率 8.2%（当依赖用）、当日仍在推送，agent/RAG 落地最贵那一步的开源首选。⚠️ 协议 NOASSERTION（商用/托管前看条款），OCR 复杂版面/手写体有下限。
+  - 语言: Python | 星标: 86,318 (今日+71)
+
 
 - **[mongodb/mongo](https://github.com/mongodb/mongo)** - 文档型 NoSQL 开山之作 —— JSON-like 文档模型 + 聚合管道 + 索引，schema 随 LLM 输出变化的发育期数据极友好，Atlas Vector Search 让 RAG 不必再引向量库；28,777 星、20.4% fork、⚠️ 协议 NOASSERTION（SSPL 非 OSI 开源，对外托管需商业授权）、57 issues 多数问题在 Jira 别误读成低维护量。
   - 语言: C++ | 星标: 28,777 (今日+7)
@@ -580,7 +603,11 @@
   - 星标: 54,263 (今日+1,780)
 
 
-## Ml Infra (25)
+## Ml Infra (26)
+
+- **[future-agi/future-agi](https://github.com/future-agi/future-agi)** - LLM / AI agent 应用的开源端到端平台 —— Tracing · Evals · Simulations · Datasets · Gateway · Guardrails 全栈自托管，把评测从库扩张成「观测→合成数据集→模拟沙箱→护栏」闭环；8 个月 6,479 星、今日 +906 本批增速第一、800 fork（12.3%）、Apache-2.0 附官网 futureagi.com；⚠️ 1,199 issues/6.4k 星偏高、面铺太宽，先只取 evals 与 gateway 两块试。
+  - 语言: Python | 星标: 6,479 (今日+906)
+
 
 - **[mlflow/mlflow](https://github.com/mlflow/mlflow)** - 开源 AI 工程平台（实验追踪 / 模型注册 / 评测 / 线上监控）—— 8 年老仓、今日仍在推送，topics 已换成 agentops / ai-governance / llm-evaluation：agent 时代「可复现 + 可审计 + 可回滚」的记录层还得落回这一格；29,443 星、fork 率 23.1%（真被团队改着跑）、1,288 issues 属巨大维护面；Apache-2.0，自建先定 Postgres + artifact store 与清理策略。
   - 语言: Python | 星标: 29,443 (今日+14)
@@ -856,3 +883,4 @@
 - [2026-12-24.md](./daily/2026-12-24.md) - 今日精选
 - [2026-12-25.md](./daily/2026-12-25.md) - 今日精选
 - [2026-12-26.md](./daily/2026-12-26.md) - 今日精选
+- [2026-12-27.md](./daily/2026-12-27.md) - 今日精选
