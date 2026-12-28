@@ -1,9 +1,11 @@
 # GitHub 项目分类索引
 
-最后更新: 2026-12-27 (共 301 个项目)
+最后更新: 2026-12-28 (共 306 个项目)
 
 
-## AI Speech & Local Tools (5)
+## AI Speech & Local Tools (6)
+- **[openai/whisper](https://github.com/openai/whisper)** - OpenAI 的语音识别开山之作 —— 68 万小时弱监督训练的 ASR 多语种模型，本地可跑、MIT，整个本地听写生态的根（Handy / hex / VoiceStudio 底层都是 whisper 系）；116,288 星、今日 +204、fork 率 12.1%、fork 14,113；⚠️ 最后推送 2026-08-31（近四个月未推）+ 229 issues，上游事实停滞，上生产走 faster-whisper / WhisperX / whisper.cpp。
+
 
 - **[fastrepl/anarlog](https://github.com/fastrepl/anarlog)** - 本地优先的 AI 会议记事本（Granola 开源替代）—— 无 bot 进会、数据落本地 SQLite、BYOK 自带模型 Key，原生 Rust/GPUI 桌面应用 + MCP 接口，押的是法务/医疗/HR 面谈这类云端进不去的合规场景；两年老仓 10,568 星、仅 22 issues、当日仍在推送，MIT。
   - 语言: Rust | 星标: 10,568 (今日+24)
@@ -16,7 +18,9 @@
   - 语言: Python | 星标: 40,257 (今日+150)
 - **[debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)** - 开源本地化 ElevenLabs 替代品 —— 语音克隆/设计/视频配音/听写/有声书，支持 646 种语言，AGPL-3.0。
   - 语言: Python | 星标: 83,354（2026-10-14 收录）
-## Ai Science & Resources (9)
+## Ai Science & Resources (10)
+- **[NVIDIA/warp](https://github.com/NVIDIA/warp)** - 用 Python 写 GPU 内核的框架 —— 即时编译 Python 函数为 CUDA kernel，可微分物理仿真 / 机器人学 / ML 前处理，**不是仿真器而是造仿真器的语言层**（physicsnemo 以它为后端，mujoco 是对照面）；3 年 8 个月老仓、8,078 星、今日 +230、fork 率 10.3%、Apache-2.0、当日仍在推送；⚠️ 675 issues（8.3%）属编译器类常态，上生产锁 CUDA/驱动矩阵，非 NVIDIA 硬件价值打折。
+
 
 - **[google/or-tools](https://github.com/google/or-tools)** - Google 的运筹优化工具箱 —— 线性/混合整数规划、约束规划（CP-SAT）、路径规划（VRP）与调度一站齐全，SCIP/HiGHS/CBC/GLOP 多后端，Python/C++/Java/C# 建模接口对 LLM 生成模型代码几乎零门槛；11 年老仓 15,315 星、今日 +207、fork 率 17.5% 真在改代码、137 issues、Apache-2.0；agent 做「带硬约束的决策」（排班/路径/预算/调度）时它是最稳的可行性裁判。⚠️ 求解时长与规模强相关，NP-hard 问题别让 LLM 凭感觉解。
   - 语言: C++ | 星标: 15,315 (今日+207)
@@ -286,7 +290,9 @@
 - **[Apollo-11](https://github.com/chrislgarry/Apollo-11)** - 阿波罗11号引导计算机（AGC）的原始源代码，登月计划的蓝图。
   - 语言: Assembly | 星标: 74,257
 
-## Ai Agents (43)
+## Ai Agents (44)
+- **[lusor-ai/lusor](https://github.com/lusor-ai/lusor)** - 把 agent 送上手机 —— 云上规模化部署**真 iPhone / Android 设备**供 agent 操作（不是模拟器）；3 个月 1,743 星、今日 +58、fork 率 14.2%（真在改）、仅 23 issues、MIT、官网 lusor.ai、当日仍在推送；与 scrcpy（本地投屏）、agent-desktop（桌面）拼出「agent 的移动端手脚」；⚠️ 体量小、topics 混噪声，多机并发账号风控自担。
+
 
 - **[anthropics/claude-code-action](https://github.com/anthropics/claude-code-action)** - Anthropic 官方 Claude Code GitHub Action —— 把 coding agent 塞进 CI/PR 流水线，issue/PR 触发即改代码、跑检查、回评论；1.1 万星、fork 率 22.0%（大批团队真把它嵌进自家 CI 改流程）、1,031 issues 属爆量期噪声、MIT，与 claude-code/sandbox-runtime 同属「模型厂往工作流层下沉」。
   - 语言: TypeScript | 星标: 11,020 (今日+253)
@@ -430,7 +436,9 @@
 - **[withmarbleapp/os-taxonomy](https://github.com/withmarbleapp/os-taxonomy)** - Marble 出品的开源分类法，把分散的数据源、agent 输出、网页内容统一到一套可机读、可对齐的标签体系下。
   - 语言: JavaScript | 星标: 6,121 (今日+284)
 
-## Developer Tools (33)
+## Developer Tools (34)
+- **[HeyPuter/everything](https://github.com/HeyPuter/everything)** - 「从零重写并开源全世界的软件」—— Puter 团队批量重做计划，topics 直点 adobe/photoshop/cad/office/spreadsheet；10-13 建仓 2.5 个月 14,488 星、今日 **+1,529 全场第一**、89 issues、fork 率 10.2%、MIT；⚠️ 是叙事不是交付，最后推送 2026-12-18（10 天前），当方法论与样板仓看，别当生产依赖；同团队 puter 已收录。
+
 
 - **[pydantic/pydantic](https://github.com/pydantic/pydantic)** - 用类型注解做数据校验 —— FastAPI 的校验内核，也是 LLM 结构化输出 / tool-calling 的默认管道，schema 一写校验+报错+重试全自动；30,133 星、fork 率 11.3%（当依赖用不改源，健康画像）、662 issues、MIT；⚠️ v1→v2 迁移老教程仍在流通，别照抄。
   - 语言: Python | 星标: 30,133 (今日+34)
@@ -730,7 +738,9 @@
 - **[0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)** - 给 AI agent 的安全工具总线（MCP server）—— 把 150+ 传统安全工具包成机器可读契约，Claude/GPT/Copilot 自主跑渗透、漏洞发现、bug bounty；15,749 星、fork 率 20.7%、138 issues 工程收口不差，今日 +299 老树回榜；⚠️ 最后推送 2026-08-03 热度高于活跃度，**仅限合法授权测试**。
   - 语言: Python | 星标: 15,749 (今日+299)
 
-## Security Tools (5)
+## Security Tools (6)
+- **[yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser)** - 给 AI agent 用的开源反检测指纹浏览器 —— patched Chromium + 隔离 profile + 代理 + 本地运行时 + MCP server（面向 Claude / GPT-Codex / Antigravity）；10-25 建仓 1,159 星、今日 +227、**fork 率 19.5% 本批最高**、仅 21 issues、MIT、中文站 moltskin.org；补齐「agent 上网」第三格（标准自动化 / lightpanda 自研引擎 / 真人指纹身份）；⚠️ **红线条目**：anti-detect 贴着绕过风控与平台条款，仅自有账号与授权场景，观察位不当依赖。
+
 
 - **[aquasecurity/trivy](https://github.com/aquasecurity/trivy)** - 容器/K8s/云/IaC 全场景一体化安全扫描器 —— 漏洞/错误配置/密钥/SBOM 一条命令全扫，7 年 40K 星常青、fork 率 2.6% 是「必装基建」典型画像；Harbor 的镜像扫描后端就是它，CI/CD 安全合规成本最低入口，Apache-2.0。
   - 语言: Go | 星标: 40,485 (今日+48)
@@ -884,3 +894,4 @@
 - [2026-12-25.md](./daily/2026-12-25.md) - 今日精选
 - [2026-12-26.md](./daily/2026-12-26.md) - 今日精选
 - [2026-12-27.md](./daily/2026-12-27.md) - 今日精选
+- [2026-12-28.md](./daily/2026-12-28.md) - 今日精选
