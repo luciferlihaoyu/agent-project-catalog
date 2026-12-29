@@ -1,6 +1,6 @@
 # GitHub 项目分类索引
 
-最后更新: 2026-12-28 (共 306 个项目)
+最后更新: 2026-12-29 (共 307 个项目)
 
 
 ## AI Speech & Local Tools (6)
@@ -755,7 +755,7 @@
 - **[NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra)** - Ghidra is a software reverse engineering (SRE) framework...
   - 语言: Java | 星标: 87,505 (今日+1,008)
 
-## System Tools (29)
+## System Tools (30)
 
 - **[electron/electron](https://github.com/electron/electron)** - 跨平台桌面运行时（Chromium + Node.js）—— VS Code / Slack / Figma 桌面版的地基，也是大量 agent 桌面客户端（Orkas、cindy、openbot）的底层；124,507 星、14.5% fork、840 issues、MIT；⚠️ Tauri / GPUI 等 Rust 系方案在体积与 GPU 渲染上挤压，升级主版本会连带破坏原生模块。
   - 语言: C++ | 星标: 124,507 (今日+17)
@@ -767,6 +767,8 @@
 
 - **[Genymobile/scrcpy](https://github.com/Genymobile/scrcpy)** - Android 设备投屏与控制王者 —— USB/ADB 低延迟显示+控制+录制，无需 root；Genymotion 团队出品、8 年 15.8 万星常青树（今日 +174 仍在上榜），纯 C 单二进制 Apache-2.0，适合嵌进自动化管线的设备控制层。
   - 语言: C | 星标: 157,791 (今日+174)
+- **[thisnick/agent-wechat](https://github.com/thisnick/agent-wechat)** - 开源微信客户端替代品（Rust 直连协议）—— 不跑官方微信、不做 GUI 点击/hook，同一后端同时开桌面端 + `wx` CLI + HTTP/WS API + **OpenClaw 插件**（21 个结构化工具，DM/群白名单默认关）；兼容官方 WeChat for Linux profile 可原地读写，纯 Rust `wechat-protocol` 可编 wasm32；11 个月 3,534 星、今日 +841（本批唯一新收录）、fork 率 44.7%（二次开发密度高）、仅 67 issues、MIT。⚠️ 第三方客户端，微信可能限号，只用小号/自有账号；`wx serve` + 历史消息 = 极高敏感面，务必白名单 + 最小权限 + 不暴露公网。
+  - 语言: Rust | 星标: 3,534 (今日+841)
 - **[qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent)** - 老牌开源 BitTorrent 客户端 —— 14 年 4.3 万星、无广告无捆绑的 uTorrent 替代品事实标准，C++/Qt 跨平台 + WebUI；今日回榜多为教程/怀旧内容带量。⚠️ NOASSERTION（GPL 系自定义），BT 使用遵守地区合规。
   - 语言: C++ | 星标: 42,599 (今日+45)
 
@@ -895,3 +897,4 @@
 - [2026-12-26.md](./daily/2026-12-26.md) - 今日精选
 - [2026-12-27.md](./daily/2026-12-27.md) - 今日精选
 - [2026-12-28.md](./daily/2026-12-28.md) - 今日精选
+- [2026-12-29.md](./daily/2026-12-29.md) - 今日精选
