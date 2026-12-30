@@ -1,6 +1,6 @@
 # GitHub 项目分类索引
 
-最后更新: 2026-12-29 (共 307 个项目)
+最后更新: 2026-12-30 (共 309 个项目)
 
 
 ## AI Speech & Local Tools (6)
@@ -121,8 +121,10 @@
 - **[grafana/loki](https://github.com/grafana/loki)** - Like Prometheus, but for logs —— 只索引标签不索引正文的日志聚合，LogQL 查询，成本比全文索引低一个数量级，与 Grafana 零成本打通；⚠️ AGPL-3.0，做 SaaS 对外提供需评估开源义务。
   - 语言: Go | 星标: 29,525 (今日+29)
 
-## Content Creation (13)
+## Content Creation (14)
 
+- **[shinyobjectz/raea](https://github.com/shinyobjectz/raea)** - Render Anything Engine —— 让 AI 写 React/TypeScript 直接渲染视频/动效/3D/游戏，Rust + Bevy 内核 + 自家 GPU，2 个半月 7,789 星、今日 +295、仅 19 issues、fork 率 7.6%；一个 .tsx 既可 render 出片也可 play 当游戏，`--frame`/`check` 让 agent 自己看帧验收；⚠️ 协议 FSL-1.1-ALv2（时滞转 Apache + 禁竞品，非 OSI）、作者自述实验性发布。
+  - 语言: TypeScript | 星标: 7,789 (今日+295)
 - **[RxinnotRstar/Rxinns-video-museum](https://github.com/RxinnotRstar/Rxinns-video-museum)** - 「收录某些奇怪的视频。」2021 年老仓纯内容收录，今日 +930 突然冲榜（本批第二）、6,321 星、20 issues、协议未标注、无代码可跑；属流量现象条目，仅作趋势观察别当技术信号读。⚠️ 视频版权与 bilibili 条款自核，不建议当素材源引用。
   - 语言: JavaScript | 星标: 6,321 (今日+930)
 
@@ -405,8 +407,10 @@
 - **[ifixai-ai/iFixAi](https://github.com/ifixai-ai/iFixAi)** - Independent Auditing of AI Agents. Run by human or the agent itself, to answer the most crucial ques...
   - 语言: Python | 星标: 27,409 (今日+2,109)
 
-## Data Intelligence (9)
+## Data Intelligence (10)
 
+- **[infiniflow/ragflow](https://github.com/infiniflow/ragflow)** - RAG 引擎长成「agent 原生数据库」—— 深度文档理解 + 模板化 chunking + Agentic Retrieval（四档思考深度）+ Knowledge Compilation（编译成 Wiki/Graph/PageIndex/**Skills**）；96,671 星、今日 +280、fork 率 12.3%、Apache-2.0、2026-11-06 发 1.0.0、语言已转 Go；与已收录 MinerU 首尾相接构成企业知识库开源默认链；⚠️ 1,001 issues 属企业级部署复杂度常态。
+  - 语言: Go | 星标: 96,671 (今日+280)
 - **[opendatalab/MinerU](https://github.com/opendatalab/MinerU)** - 复杂文档（PDF/Office/扫描件）→ LLM 可直接消费的 markdown/JSON —— 版面分析+公式+表格+图片定位一条链，for Agentic workflows；86,318 星、今日 +71、仅 11 open issues、fork 率 8.2%（当依赖用）、当日仍在推送，agent/RAG 落地最贵那一步的开源首选。⚠️ 协议 NOASSERTION（商用/托管前看条款），OCR 复杂版面/手写体有下限。
   - 语言: Python | 星标: 86,318 (今日+71)
 
@@ -898,3 +902,4 @@
 - [2026-12-27.md](./daily/2026-12-27.md) - 今日精选
 - [2026-12-28.md](./daily/2026-12-28.md) - 今日精选
 - [2026-12-29.md](./daily/2026-12-29.md) - 今日精选
+- [2026-12-30.md](./daily/2026-12-30.md) - 今日精选
