@@ -1,6 +1,6 @@
 # GitHub 项目分类索引
 
-最后更新: 2026-12-30 (共 309 个项目)
+最后更新: 2026-12-31 (共 311 个项目)
 
 
 ## AI Speech & Local Tools (6)
@@ -163,7 +163,10 @@
 **[zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)** - 一个链接，一键出片 —— 开源 AI 视频剪辑桌面工具，把播客/访谈/课程等长视频自动剪成短视频，生成字幕/封面/发布文案，一次产出适配抖音/小红书/TikTok/Reels/Shorts；MIT + 17.3% 高 fork 率（真在改着用）、带 MCP 可按 agent 调用；与 MoneyPrinterTurbo 互补（造内容 vs 榨存量）。
   - 语言: Python | 星标: 11,219 (今日+126)
 
-## Agent Skills (47)
+## Agent Skills (48)
+
+- **[coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)** - 给 Claude Code / AI agent 的营销职能技能包 —— CRO、文案、SEO、分析、增长工程按职能切开，MIT、独立官网 + Claude Code 插件形态，跨 claude-code/codex 分发；一年 7 万星（69,927）、今日 +313、fork 率 15.0%（这个量级里偏高，说明被改造成自家方法论）、129 issues、2026-12-29 仍在推送。技能包继设计/动效/代码理解之后开到「营销增长」这一格 —— 非工程岗用 agent 的需求被验证。⚠️ 营销/SEO 建议需人工核，算法变动下易过期。
+  - 语言: JavaScript | 星标: 69,927 (今日+313)
 
 - **[sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills)** - LinkedIn 内容运营的 Claude skills —— 12 个 Claude Code/Codex 技能：写帖、写评论、分析 feed、排发布节奏，终端里跑完；7,276 星、今日 +71、仅 14 open issues、MIT、跨双 harness 分发，与 agent-sprite-forge/ui-ux-pro-max 同构（技能包按「专业产出物」切细）。⚠️ 生成内容人工核、平台条款与自动化合规自核。
   - 语言: Python | 星标: 7,276 (今日+71)
@@ -759,7 +762,10 @@
 - **[NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra)** - Ghidra is a software reverse engineering (SRE) framework...
   - 语言: Java | 星标: 87,505 (今日+1,008)
 
-## System Tools (30)
+## System Tools (31)
+
+- **[physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker)** - UEFI pre-driver 的 NVIDIA 显卡解锁器（Rust）—— SEC2 scrubber → FWSEC/WPR2 → signed Booter → arbitrary-PLM-attack falcgen payload，改 SS/ReBAR/GPC/TPC，覆盖 Windows/Linux/Hackintosh 等所有 EFI 可启动系统，作者称 RTX 20/30/40 与 GTX 16 多数型号验证通过；两个月 5,881 星、今日 **+1,170 全场第一**、fork 率 7.8%、100 issues、GPL-2.0。与 techo5/microduck/localthings 同属「不换硬件、剥掉厂商限制」线，但下沉到显卡固件与安全配置。⚠️ 改 UEFI/PLM 属改硬件固件：变砖、保修失效、Secure Boot 签名链风险自担。
+  - 语言: Rust | 星标: 5,881 (今日+1,170)
 
 - **[electron/electron](https://github.com/electron/electron)** - 跨平台桌面运行时（Chromium + Node.js）—— VS Code / Slack / Figma 桌面版的地基，也是大量 agent 桌面客户端（Orkas、cindy、openbot）的底层；124,507 星、14.5% fork、840 issues、MIT；⚠️ Tauri / GPUI 等 Rust 系方案在体积与 GPU 渲染上挤压，升级主版本会连带破坏原生模块。
   - 语言: C++ | 星标: 124,507 (今日+17)
@@ -903,3 +909,4 @@
 - [2026-12-28.md](./daily/2026-12-28.md) - 今日精选
 - [2026-12-29.md](./daily/2026-12-29.md) - 今日精选
 - [2026-12-30.md](./daily/2026-12-30.md) - 今日精选
+- [2026-12-31.md](./daily/2026-12-31.md) - 今日精选
