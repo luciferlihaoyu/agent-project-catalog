@@ -1,6 +1,6 @@
 # GitHub 项目分类索引
 
-最后更新: 2026-12-31 (共 311 个项目)
+最后更新: 2027-01-01 (共 315 个项目)
 
 
 ## AI Speech & Local Tools (6)
@@ -48,7 +48,10 @@
 - **[google-research/harness2](https://github.com/google-research/harness2)** - Recursive Agent Harnessing —— Google Research 把 harness 当递归优化对象：任务级 Propose–Probe–Compose（探行为差异合成新 harness，无需 ground-truth）+ harnessing 级持久 improvement harness 沉淀教训，模型权重不动；两个半月 30,912 星、10% fork、Apache-2.0 附 arXiv/官网/JobBench；⚠️ 最后推送 2026-11-02 论文型发布仓，适合预研底座别当生产依赖。
   - 语言: Python | 星标: 30,912 (今日+352)
 
-## Backend Platform (21)
+## Backend Platform (22)
+- **[hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet)** - Go 写的后台任务 / AI agent / 持久工作流编排引擎 —— DAG + 并发 + 事件驱动 + durable execution，对标 Temporal 更轻、带 FastAPI 集成；8,763 星、今日 +35、fork 率 6.8%（当基建用不改源码的画像）、仅 62 issues、3 年老仓当日仍在推送、MIT 可自托管；agent 长任务「挂了能续跑」的执行层，与 deer-flow（骨架）/ LoopForge（交付门）互补。
+  - 语言: Go | 星标: 8,763 (今日+35)
+
 
 - **[apache/kafka](https://github.com/apache/kafka)** - 分布式事件流的事实标准 —— 15 年建仓当日仍在推送，日志总线 / CDC / Kafka Streams+Connect 一条链；34,446 星、fork 率 45.8% 全榜最高档（发行打包与企业私有化修改，不是参与度）；KRaft 去 ZooKeeper 已完成，新版重点在弹性扩缩与分层存储；Apache-2.0，⚠️ 重运维组件，小团队别为了 Kafka 而 Kafka。
   - 语言: Java | 星标: 34,446 (今日+17)
@@ -295,7 +298,10 @@
 - **[Apollo-11](https://github.com/chrislgarry/Apollo-11)** - 阿波罗11号引导计算机（AGC）的原始源代码，登月计划的蓝图。
   - 语言: Assembly | 星标: 74,257
 
-## Ai Agents (44)
+## Ai Agents (45)
+- **[bytedance/deer-flow](https://github.com/bytedance/deer-flow)** - 字节开源的 long-horizon SuperAgent harness —— 沙箱 + 记忆 + 工具 + skill + subagent + 消息网关齐备，专吃几分钟到几小时的多阶段任务（调研/写码/创作）；88,285 星、今日 +376（本批第一）、12,643 fork（fork 率 14.3% 真在改）、971 issues 属热点常态、MIT、建仓 2025-05 昨天仍在推送；与 harness2（harness 自优化）、LoopForge（交付审批门）同主线不同切面；⚠️ 上生产锁版本，harness 层接口随时变。
+  - 语言: Python | 星标: 88,285 (今日+376)
+
 - **[lusor-ai/lusor](https://github.com/lusor-ai/lusor)** - 把 agent 送上手机 —— 云上规模化部署**真 iPhone / Android 设备**供 agent 操作（不是模拟器）；3 个月 1,743 星、今日 +58、fork 率 14.2%（真在改）、仅 23 issues、MIT、官网 lusor.ai、当日仍在推送；与 scrcpy（本地投屏）、agent-desktop（桌面）拼出「agent 的移动端手脚」；⚠️ 体量小、topics 混噪声，多机并发账号风控自担。
 
 
@@ -618,7 +624,10 @@
   - 星标: 54,263 (今日+1,780)
 
 
-## Ml Infra (26)
+## Ml Infra (27)
+- **[OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o)** - 面壁智能的端侧全模态小模型 —— See, listen, speak while thinking and acting：视觉 + 语音输入 + 语音输出 + 思考/行动串成一条链，Apache-2.0 可商用；28,045 星、今日 +213、fork 率 7.9%、85 issues、2024-01 建仓至今日更；库内 whisper（ASR）/ VoxCPM（TTS）/ hex、Handy（本地听写）之外唯一把「看听说想」合一的小模型，离线语音助手栈已凑齐；⚠️ 显存/量化敏感，落地先测自家设备量化版本。
+  - 语言: Python | 星标: 28,045 (今日+213)
+
 
 - **[future-agi/future-agi](https://github.com/future-agi/future-agi)** - LLM / AI agent 应用的开源端到端平台 —— Tracing · Evals · Simulations · Datasets · Gateway · Guardrails 全栈自托管，把评测从库扩张成「观测→合成数据集→模拟沙箱→护栏」闭环；8 个月 6,479 星、今日 +906 本批增速第一、800 fork（12.3%）、Apache-2.0 附官网 futureagi.com；⚠️ 1,199 issues/6.4k 星偏高、面铺太宽，先只取 evals 与 gateway 两块试。
   - 语言: Python | 星标: 6,479 (今日+906)
@@ -745,7 +754,10 @@
 - **[0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)** - 给 AI agent 的安全工具总线（MCP server）—— 把 150+ 传统安全工具包成机器可读契约，Claude/GPT/Copilot 自主跑渗透、漏洞发现、bug bounty；15,749 星、fork 率 20.7%、138 issues 工程收口不差，今日 +299 老树回榜；⚠️ 最后推送 2026-08-03 热度高于活跃度，**仅限合法授权测试**。
   - 语言: Python | 星标: 15,749 (今日+299)
 
-## Security Tools (6)
+## Security Tools (7)
+- **[soxoj/maigret](https://github.com/soxoj/maigret)** - OSINT 老牌工具 —— 给一个用户名去 3 万个网站排查账号并出档案报告（HTML/PDF），Python CLI + 网页版，MIT；6 年老仓 42,939 星、今日 +152、fork 率 8.3%、97 issues、昨天仍在推送；与 sherlock 互为姊妹（sherlock 数百站、maigret 3 万站+完整报告），个人隐私自查/取证/CTI/合规背调常青件；⚠️ 仅限合法授权场景，不得用于骚扰或未授权画像。
+  - 语言: Python | 星标: 42,939 (今日+152)
+
 - **[yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser)** - 给 AI agent 用的开源反检测指纹浏览器 —— patched Chromium + 隔离 profile + 代理 + 本地运行时 + MCP server（面向 Claude / GPT-Codex / Antigravity）；10-25 建仓 1,159 星、今日 +227、**fork 率 19.5% 本批最高**、仅 21 issues、MIT、中文站 moltskin.org；补齐「agent 上网」第三格（标准自动化 / lightpanda 自研引擎 / 真人指纹身份）；⚠️ **红线条目**：anti-detect 贴着绕过风控与平台条款，仅自有账号与授权场景，观察位不当依赖。
 
 
@@ -910,3 +922,4 @@
 - [2026-12-29.md](./daily/2026-12-29.md) - 今日精选
 - [2026-12-30.md](./daily/2026-12-30.md) - 今日精选
 - [2026-12-31.md](./daily/2026-12-31.md) - 今日精选
+- [2027-01-01.md](./daily/2027-01-01.md) - 今日精选
