@@ -1,9 +1,12 @@
 # GitHub 项目分类索引
 
-最后更新: 2027-01-01 (共 315 个项目)
+最后更新: 2027-01-02 (共 320 个项目)
 
 
-## AI Speech & Local Tools (6)
+## AI Speech & Local Tools (7)
+- **[huggingface/speech-to-speech](https://github.com/huggingface/speech-to-speech)** - HF 官方开源语音 agent 管线 —— STT→LLM→TTS 三段开源模型串成一条链，含 VAD 断句/首包延迟/打断回调等工程活；14,753 星、今日 +195、fork 率 12.3%（本批最高，真在改）、134 issues、Apache-2.0、最后推送 2026-12-26；库里 whisper/VoxCPM/hex/Handy/MiniCPM-o 都是单点，**它是把单点串起来的缺环**；⚠️ 推送节奏偏慢，端到端首字延迟对 GPU 敏感，落地先实测。
+  - 语言: Python | 星标: 14,753 (今日+195)
+
 - **[openai/whisper](https://github.com/openai/whisper)** - OpenAI 的语音识别开山之作 —— 68 万小时弱监督训练的 ASR 多语种模型，本地可跑、MIT，整个本地听写生态的根（Handy / hex / VoiceStudio 底层都是 whisper 系）；116,288 星、今日 +204、fork 率 12.1%、fork 14,113；⚠️ 最后推送 2026-08-31（近四个月未推）+ 229 issues，上游事实停滞，上生产走 faster-whisper / WhisperX / whisper.cpp。
 
 
@@ -449,7 +452,13 @@
 - **[withmarbleapp/os-taxonomy](https://github.com/withmarbleapp/os-taxonomy)** - Marble 出品的开源分类法，把分散的数据源、agent 输出、网页内容统一到一套可机读、可对齐的标签体系下。
   - 语言: JavaScript | 星标: 6,121 (今日+284)
 
-## Developer Tools (34)
+## Developer Tools (36)
+- **[DavidHDev/react-bits](https://github.com/DavidHDev/react-bits)** - React/Next.js 动画与交互组件库 —— 渐变/粒子/3D/滚动触发百余件现成物料，并做成机器可读的组件目录（自述 Built for humans and AI agents）；56,696 星、今日 **+397 本批第一**、fork 率 5.2%、**仅 10 open issues**、创建 2024-08、当日仍在推送；与 ui-ux-pro-max-skill、shadcn 系构成「设计规范 → 组件物料」上下游；⚠️ 协议 NOASSERTION，商用前必读 license。
+  - 语言: JavaScript | 星标: 56,696 (今日+397)
+
+- **[LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird)** - 真正独立的浏览器 —— 不从 Chromium/Gecko 分支，LibWeb/LibJS 引擎从零自研并已迁到 Rust；73,620 星、今日 +161、fork 率 4.8%（多为看与学）、979 issues、BSD-2-Clause、2024-05 建仓当日仍在推送；与库里 lightpanda-io/browser 构成「非 Chromium 引擎」两条路（它面向消费者浏览器，lightpanda 面向 headless 自动化）；⚠️ 多年烧钱工程 + 迁移进行中，值得盯别当依赖。
+  - 语言: Rust | 星标: 73,620 (今日+161)
+
 - **[HeyPuter/everything](https://github.com/HeyPuter/everything)** - 「从零重写并开源全世界的软件」—— Puter 团队批量重做计划，topics 直点 adobe/photoshop/cad/office/spreadsheet；10-13 建仓 2.5 个月 14,488 星、今日 **+1,529 全场第一**、89 issues、fork 率 10.2%、MIT；⚠️ 是叙事不是交付，最后推送 2026-12-18（10 天前），当方法论与样板仓看，别当生产依赖；同团队 puter 已收录。
 
 
@@ -754,7 +763,10 @@
 - **[0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)** - 给 AI agent 的安全工具总线（MCP server）—— 把 150+ 传统安全工具包成机器可读契约，Claude/GPT/Copilot 自主跑渗透、漏洞发现、bug bounty；15,749 星、fork 率 20.7%、138 issues 工程收口不差，今日 +299 老树回榜；⚠️ 最后推送 2026-08-03 热度高于活跃度，**仅限合法授权测试**。
   - 语言: Python | 星标: 15,749 (今日+299)
 
-## Security Tools (7)
+## Security Tools (8)
+- **[google/osv-scanner](https://github.com/google/osv-scanner)** - Go 写的依赖漏洞扫描器 —— 数据源 osv.dev（OSV schema 已成行业标准），一条命令扫 lockfile/SBOM/容器/源码；12,632 星、今日 +144、fork 率 7.7%、123 issues、Apache-2.0、4 年老仓当日仍在推送；与 trivy 互补（trivy 走广度，它走数据权威），单二进制 + SARIF + 退出码驱动适合当 CI 门禁；⚠️ 基于已知 advisory，0-day 扫不出来。
+  - 语言: Go | 星标: 12,632 (今日+144)
+
 - **[soxoj/maigret](https://github.com/soxoj/maigret)** - OSINT 老牌工具 —— 给一个用户名去 3 万个网站排查账号并出档案报告（HTML/PDF），Python CLI + 网页版，MIT；6 年老仓 42,939 星、今日 +152、fork 率 8.3%、97 issues、昨天仍在推送；与 sherlock 互为姊妹（sherlock 数百站、maigret 3 万站+完整报告），个人隐私自查/取证/CTI/合规背调常青件；⚠️ 仅限合法授权场景，不得用于骚扰或未授权画像。
   - 语言: Python | 星标: 42,939 (今日+152)
 
@@ -774,7 +786,10 @@
 - **[NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra)** - Ghidra is a software reverse engineering (SRE) framework...
   - 语言: Java | 星标: 87,505 (今日+1,008)
 
-## System Tools (31)
+## System Tools (32)
+- **[t8y2/motty](https://github.com/t8y2/motty)** - 把 SSH/SFTP/端口转发/VNC+RDP/AI 助手/MCP 塞进一个原生窗口的 Go 桌面应用 —— 不走 WebView（自家 Viva GUI 框架），也能 Docker 里跑、浏览器访问；2 个多月 6,906 星、今日 +124、fork 率 9.1%、**706 issues（10% 高噪比）**、Apache-2.0、homelab/NAS 遥控中枢定位；与 hex/Handy/rusty-teams/flectar/mail 同属「替代 Electron」线；⚠️ 早期项目 issue 噪声大、GUI 框架生态风险自担。
+  - 语言: Go | 星标: 6,906 (今日+124)
+
 
 - **[physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker)** - UEFI pre-driver 的 NVIDIA 显卡解锁器（Rust）—— SEC2 scrubber → FWSEC/WPR2 → signed Booter → arbitrary-PLM-attack falcgen payload，改 SS/ReBAR/GPC/TPC，覆盖 Windows/Linux/Hackintosh 等所有 EFI 可启动系统，作者称 RTX 20/30/40 与 GTX 16 多数型号验证通过；两个月 5,881 星、今日 **+1,170 全场第一**、fork 率 7.8%、100 issues、GPL-2.0。与 techo5/microduck/localthings 同属「不换硬件、剥掉厂商限制」线，但下沉到显卡固件与安全配置。⚠️ 改 UEFI/PLM 属改硬件固件：变砖、保修失效、Secure Boot 签名链风险自担。
   - 语言: Rust | 星标: 5,881 (今日+1,170)
@@ -923,3 +938,4 @@
 - [2026-12-30.md](./daily/2026-12-30.md) - 今日精选
 - [2026-12-31.md](./daily/2026-12-31.md) - 今日精选
 - [2027-01-01.md](./daily/2027-01-01.md) - 今日精选
+- [2027-01-02.md](./daily/2027-01-02.md) - 今日精选
